@@ -1,0 +1,8 @@
+ARG SOLR_VERSION=9.11.0
+
+FROM eclipse-temurin:21-jdk AS java21
+FROM solr:${SOLR_VERSION}
+
+COPY --from=java21 /opt/java/openjdk /opt/java21
+ENV JAVA_HOME=/opt/java21
+ENV PATH="${JAVA_HOME}/bin:${PATH}"

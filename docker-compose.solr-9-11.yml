@@ -1,7 +1,12 @@
 name: solr-vufind
 services:
   solr-vufind:
-    image: solr:${SOLR_VERSION:-9.11.0}
+    build:
+      context: .
+      dockerfile: Dockerfile.solr
+      args:
+        SOLR_VERSION: ${SOLR_VERSION:-9.11.0}
+    image: solr-vufind:${SOLR_VERSION:-9.11.0}-java21
     container_name: solr-vufind
     restart: unless-stopped
     ports:
