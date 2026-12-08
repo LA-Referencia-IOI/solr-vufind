@@ -1,4 +1,4 @@
-name: solr-vufind
+name: vufind-solr-10-1
 services:
   solr-vufind:
     build:
@@ -7,7 +7,7 @@ services:
       args:
         SOLR_VERSION: ${SOLR_VERSION:-10.1.0}
     image: solr-vufind:${SOLR_VERSION:-10.1.0}-java21
-    container_name: solr-vufind
+    container_name: vufind-solr-10-1
     restart: unless-stopped
     ports:
       - "${SOLR_PORT:-8983}:8983"
