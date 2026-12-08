@@ -3,10 +3,10 @@
 set -eu
 
 SCRIPT_DIR=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
-COMPOSE_FILE="$SCRIPT_DIR/docker-compose.solr-9-11.yml"
+COMPOSE_FILE="$SCRIPT_DIR/docker-compose.solr-10-1.yml"
 SOURCE_DIR="$SCRIPT_DIR/vufind"
 RUNTIME_DIR="$SCRIPT_DIR/volume/solr"
-SOLR_VERSION="${SOLR_VERSION:-9.11.0}"
+SOLR_VERSION="${SOLR_VERSION:-10.1.0}"
 
 export SOLR_VERSION
 

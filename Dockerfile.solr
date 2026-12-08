@@ -1,4 +1,4 @@
-ARG SOLR_VERSION=9.11.0
+ARG SOLR_VERSION=10.1.0
 
 FROM eclipse-temurin:21-jdk AS java21
 FROM solr:${SOLR_VERSION}

@@ -32,9 +32,8 @@
        that you fully re-index after changing this setting as it can
        affect both how text is indexed and queried.
     -->
-  <luceneMatchVersion>9.11</luceneMatchVersion>
+  <luceneMatchVersion>10.0</luceneMatchVersion>
 
-  <!-- Use the classic schema style by default for VuFind -->
   <schemaFactory class="ClassicIndexSchemaFactory"/>
 
   <!-- Used to specify an alternate directory to hold all index data
@@ -42,10 +41,9 @@
        If replication is in use, this should match the replication configuration. -->
   <dataDir>${solr.solr.home:./solr}/biblio</dataDir>
 
-  <lib dir="../../../import/lib" regex="marc4j.*\.jar" />
-  <lib dir="../../../import" regex="solrmarc_core.*\.jar" />
-  <lib dir="../../vendor/modules/analysis-extras/lib" regex=".*\.jar" />
-  <lib dir="../jars" regex=".*\.jar" />
+
+  <!-- Required for per-field vector codec settings. -->
+  <codecFactory class="solr.SchemaCodecFactory"/>
 
   <indexConfig>
 
@@ -59,14 +57,14 @@
       before flushing.
       If both ramBufferSizeMB and maxBufferedDocs is set, then
       Lucene will flush based on whichever limit is hit first.  -->
-    <ramBufferSizeMB>100</ramBufferSizeMB>
+    <ramBufferSizeMB>256</ramBufferSizeMB>
     <!-- <maxBufferedDocs>1000</maxBufferedDocs> -->
 
     <!-- Fewer, larger segments: each segment has its own HNSW graph for the
          dense vector field, so fewer segments means less work per kNN query. -->
     <mergePolicyFactory class="org.apache.solr.index.TieredMergePolicyFactory">
       <int name="maxMergeAtOnce">10</int>
-      <int name="segmentsPerTier">5</int>
+      <int name="segmentsPerTier">2</int>
       <double name="maxMergedSegmentMB">15000</double>
     </mergePolicyFactory>
 
@@ -200,9 +198,9 @@
          of documents requested.  -->
     <queryResultCache
       class="solr.search.CaffeineCache"
-      size="512"
+      size="2048"
       initialSize="512"
-      autowarmCount="256"/>
+      autowarmCount="32"/>
 
   <!-- documentCache caches Lucene Document objects (the stored fields for each document).
        Since Lucene internal document ids are transient, this cache will not be autowarmed.  -->
