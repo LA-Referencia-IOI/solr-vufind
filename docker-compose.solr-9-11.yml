@@ -1,4 +1,4 @@
-name: solr-vufind
+name: vufind-solr-9-11
 services:
   solr-vufind:
     build:
@@ -7,12 +7,12 @@ services:
       args:
         SOLR_VERSION: ${SOLR_VERSION:-9.11.0}
     image: solr-vufind:${SOLR_VERSION:-9.11.0}-java21
-    container_name: solr-vufind
+    container_name: vufind-solr-9-11
     restart: unless-stopped
     ports:
       - "${SOLR_PORT:-8983}:8983"
     environment:
-      SOLR_HEAP: "${SOLR_HEAP:-4g}"
+      SOLR_HEAP: "${SOLR_HEAP:-2g}"
       SOLR_MODULES: "analysis-extras"
       SOLR_OPTS: >-
         -XX:+UseG1GC
