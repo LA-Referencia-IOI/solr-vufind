@@ -10,7 +10,7 @@ services:
     container_name: vufind-solr-9-11
     restart: unless-stopped
     ports:
-      - "${SOLR_PORT:-8983}:8983"
+      - "${SOLR_PORT:-8983}:${SOLR_PORT:-8983}"
     environment:
       SOLR_HEAP: "${SOLR_HEAP:-2g}"
       SOLR_MODULES: "analysis-extras"
@@ -26,6 +26,8 @@ services:
       - start
       - -f
       - --user-managed
+      - -p
+      - "${SOLR_PORT:-8983}"
     volumes:
       - ./volume/solr:/var/solr
       - ./volume/solr/data/jars/MarcImporter.jar:/opt/solr/server/solr-webapp/webapp/WEB-INF/lib/MarcImporter.jar:ro
