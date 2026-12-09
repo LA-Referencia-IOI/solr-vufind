@@ -1,0 +1,5 @@
+{
+  "model": "google/embeddinggemma-2",
+  "revision": "daa72c51243991dfcaf9f9137d2c573d8f7790c0",
+  "modelId": "onnx-community/embeddinggemma-2-ONNX"
+}

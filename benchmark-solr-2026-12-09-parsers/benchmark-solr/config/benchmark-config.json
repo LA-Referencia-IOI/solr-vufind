@@ -1,0 +1,76 @@
+{
+  "generated_at": "2026-12-09T16:55:23.809-03:00",
+  "runner": "macOS-27.2.1-arm64-arm-64bit",
+  "endpoints": {
+    "9.11": "http://127.0.0.1:8984/solr",
+    "10.1": "http://127.0.0.1:8983/solr"
+  },
+  "vufind": "/Users/jesiel/dev/ioi/vufind",
+  "blocks": [
+    [
+      "semantic",
+      "A1",
+      "knn",
+      1
+    ],
+    [
+      "semantic",
+      "A2",
+      "knn",
+      2
+    ],
+    [
+      "semantic",
+      "A3",
+      "vectorSimilarity",
+      1
+    ],
+    [
+      "semantic",
+      "A4",
+      "vectorSimilarity",
+      2
+    ],
+    [
+      "hybrid",
+      "B1",
+      "knn",
+      1
+    ],
+    [
+      "hybrid",
+      "B2",
+      "knn",
+      2
+    ],
+    [
+      "hybrid",
+      "B3",
+      "vectorSimilarity",
+      1
+    ],
+    [
+      "hybrid",
+      "B4",
+      "vectorSimilarity",
+      2
+    ]
+  ],
+  "timeout_seconds": 30,
+  "model": "google/embeddinggemma-2",
+  "dimension": 512,
+  "knn": {
+    "topK": 50,
+    "earlyTermination": true,
+    "efSearchScaleFactor": 1.0
+  },
+  "vectorSimilarity": {
+    "minReturn": 0.89,
+    "minTraverse": 0.88
+  },
+  "rrf_k": 60,
+  "rows": 10,
+  "start": 0,
+  "order": "Blocos do prompt; Solr 9.11 inicia consultas em posições pares a partir de zero, 10.1 as demais; repetição idêntica.",
+  "warmup": "Sem consultas oficiais de aquecimento; servidores reiniciados pelo operador antes da execução original."
+}

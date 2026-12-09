@@ -1,0 +1,56 @@
+{
+  "version": "21.0.13.1 21.0.13.1+2-LTS",
+  "name": "Eclipse Adoptium OpenJDK 64-Bit Server VM",
+  "spec": {
+    "vendor": "Oracle Corporation",
+    "name": "Java Platform API Specification",
+    "version": "21"
+  },
+  "jre": {
+    "vendor": "Eclipse Adoptium",
+    "version": "21.0.13.1"
+  },
+  "vm": {
+    "vendor": "Eclipse Adoptium",
+    "name": "OpenJDK 64-Bit Server VM",
+    "version": "21.0.13.1+2-LTS"
+  },
+  "processors": 10,
+  "memory": {
+    "free": "1.9 GB",
+    "total": "2 GB",
+    "max": "2 GB",
+    "used": "65.3 MB (%3.2)",
+    "raw": {
+      "free": 2079053424,
+      "total": 2147483648,
+      "max": 2147483648,
+      "used": 68430224,
+      "used%": 3.1865306198596954
+    }
+  },
+  "jmx": {
+    "classpath": "start.jar",
+    "commandLineArgs": [
+      "-Xms2g",
+      "-Xmx2g",
+      "-XX:+UseG1GC",
+      "-XX:+PerfDisableSharedMem",
+      "-XX:+ParallelRefProcEnabled",
+      "-XX:MaxGCPauseMillis=250",
+      "-XX:+UseLargePages",
+      "-XX:+AlwaysPreTouch",
+      "-XX:+ExplicitGCInvokesConcurrent",
+      "-XX:-OmitStackTraceInFastThrow",
+      "-XX:+CrashOnOutOfMemoryError",
+      "-XX:ErrorFile=/var/solr/logs/jvm_crash_%p.log",
+      "-XX:CompileCommand=exclude,com.github.benmanes.caffeine.cache.BoundedLocalCache::put",
+      "--add-modules=jdk.incubator.vector",
+      "-XX:+UseG1GC",
+      "-XX:MaxGCPauseMillis=200",
+      "--add-modules=jdk.incubator.vector"
+    ],
+    "startTime": "2026-12-09T19:53:21.097Z",
+    "upTimeMS": 118667
+  }
+}

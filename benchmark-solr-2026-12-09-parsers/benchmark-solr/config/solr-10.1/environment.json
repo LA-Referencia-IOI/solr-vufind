@@ -1,0 +1,68 @@
+{
+  "lucene": {
+    "solr-spec-version": "10.1.0",
+    "solr-impl-version": "10.1.0 749712b71940c9f96d824c533f32f5c56dcd3924 - ab - 2026-10-22 11:05:50",
+    "lucene-spec-version": "10.4.0",
+    "lucene-impl-version": "10.4.0 9983b7ce7fdd04f4d357688fb85c14277c15ea8d - 2026-02-20 18:05:31"
+  },
+  "mode": "std",
+  "system": {
+    "freePhysicalMemorySize": 916566016,
+    "totalMemorySize": 8319504384,
+    "availableProcessors": 10,
+    "freeMemorySize": 916566016,
+    "openFileDescriptorCount": 214,
+    "freeSwapSpaceSize": 217182208,
+    "maxFileDescriptorCount": 1048576,
+    "version": "7.0.12-linuxkit",
+    "totalSwapSpaceSize": 1073737728,
+    "committedVirtualMemorySize": 11938611200,
+    "cpuLoad": 0.005728972004167358,
+    "systemLoadAverage": 0.09375,
+    "processCpuLoad": 0.001246497155549724,
+    "systemCpuLoad": 0.0,
+    "processCpuTime": 13560000000,
+    "name": "Linux",
+    "totalPhysicalMemorySize": 8319504384,
+    "arch": "aarch64"
+  },
+  "docker": {
+    "container": "/vufind-solr-10-1",
+    "image": "solr-vufind:10.1.0-java21",
+    "memory_limit_bytes": 0,
+    "memory_swap_bytes": 0,
+    "nano_cpus": 0,
+    "cpuset": "",
+    "started_at": "2026-12-09T19:52:57.108789674Z"
+  },
+  "core_status": {
+    "name": "biblio",
+    "instanceDir": "/var/solr/data/biblio",
+    "dataDir": "/var/solr/data/biblio/",
+    "config": "solrconfig.xml",
+    "schema": "schema.xml",
+    "startTime": "2026-12-09T19:53:00.997Z",
+    "uptime": 138641,
+    "index": {
+      "numDocs": 223040,
+      "maxDoc": 232233,
+      "deletedDocs": 9193,
+      "version": 12192,
+      "segmentCount": 14,
+      "current": true,
+      "hasDeletions": true,
+      "directory": "NRTCachingDirectory(MMapDirectory@/var/solr/data/biblio/index lockFactory=org.apache.lucene.store.NativeFSLockFactory@198ad71b; maxCacheMB=48.0 maxMergeSizeMB=4.0)",
+      "segmentsFile": "segments_22b",
+      "segmentsFileSizeInBytes": 1331,
+      "userData": {
+        "commitCommandVer": "1884119549124542464",
+        "commitTimeMSec": "1796836423039"
+      },
+      "lastModified": "2026-12-09T17:13:43.039Z",
+      "sizeInBytes": 4154308688,
+      "size": "3.87 GB"
+    }
+  },
+  "vector_coverage": 223039,
+  "schema_type_on_disk": "<fieldType name=\"knn_vector\" \n    class=\"solr.ScalarQuantizedDenseVectorField\" \n    vectorDimension=\"512\" similarityFunction=\"dot_product\" vectorEncoding=\"FLOAT32\" knnAlgorithm=\"hnsw\" hnswM=\"16\" hnswEfConstruction=\"100\" bits=\"7\"/>"
+}

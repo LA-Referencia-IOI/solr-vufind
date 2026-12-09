@@ -3,6 +3,8 @@
 Ambiente Docker para os cores `biblio`, `authority`, `reserves` e `website`.
 Requer Docker Engine e Docker Compose. Execute `./solr.sh start`, `./solr.sh restart` ou `./solr.sh stop`. O serviço fica em `http://localhost:8983/solr`. As variáveis `SOLR_PORT` e `SOLR_HEAP` podem ser ajustadas; o heap padrão é 4 GB. Reserve memória adicional para o cache de páginas do sistema operacional.
 
+Use um número em `SOLR_PORT`. O Compose publica essa porta no host e inicia o Solr na mesma porta dentro do contêiner.
+
 ## Migração e índice vetorial
 
 Antes de iniciar a nova versão, faça backup consistente de `volume/solr` com o Solr parado e teste a migração em uma cópia. O Solr 10 consegue ler índices criados pelo Lucene 9, mas não índices criados pelo Lucene 8 ou anteriores. Confirme a origem dos índices e faça a reindexação a partir dos dados originais quando necessário. Não é seguro retornar ao Solr 9 usando índices modificados pelo Solr 10: restaure o backup.

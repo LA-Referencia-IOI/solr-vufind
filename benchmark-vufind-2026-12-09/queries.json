@@ -1,0 +1,77 @@
+[
+  {
+    "id": "pt01",
+    "language": "pt",
+    "text": "aprendizagem baseada em projetos no ensino médio"
+  },
+  {
+    "id": "pt02",
+    "language": "pt",
+    "text": "habitação social e segregação urbana nas metrópoles brasileiras"
+  },
+  {
+    "id": "pt03",
+    "language": "pt",
+    "text": "ciência aberta"
+  },
+  {
+    "id": "pt04",
+    "language": "pt",
+    "text": "alfabetização no ensino fundamental"
+  },
+  {
+    "id": "pt05",
+    "language": "pt",
+    "text": "restauração florestal no bioma amazônico"
+  },
+  {
+    "id": "en01",
+    "language": "en",
+    "text": "project-based learning in high school"
+  },
+  {
+    "id": "en02",
+    "language": "en",
+    "text": "social housing and urban segregation in Brazilian metropolitan areas"
+  },
+  {
+    "id": "en03",
+    "language": "en",
+    "text": "open science"
+  },
+  {
+    "id": "en04",
+    "language": "en",
+    "text": "literacy in elementary education"
+  },
+  {
+    "id": "en05",
+    "language": "en",
+    "text": "forest restoration in the Amazon biome"
+  },
+  {
+    "id": "es01",
+    "language": "es",
+    "text": "aprendizaje basado en proyectos en la educación secundaria"
+  },
+  {
+    "id": "es02",
+    "language": "es",
+    "text": "vivienda social y segregación urbana en las metrópolis brasileñas"
+  },
+  {
+    "id": "es03",
+    "language": "es",
+    "text": "ciencia abierta"
+  },
+  {
+    "id": "es04",
+    "language": "es",
+    "text": "alfabetización en la educación primaria"
+  },
+  {
+    "id": "es05",
+    "language": "es",
+    "text": "restauración forestal en el bioma amazónico"
+  }
+]

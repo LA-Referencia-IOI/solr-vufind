@@ -1,0 +1,28 @@
+{
+  "field": {
+    "name": "vector",
+    "type": "knn_vector",
+    "indexed": true,
+    "stored": false
+  },
+  "fieldType": {
+    "name": "knn_vector",
+    "class": "solr.ScalarQuantizedDenseVectorField",
+    "knnAlgorithm": "hnsw",
+    "bits": "7",
+    "hnswEfConstruction": "100",
+    "vectorDimension": "512",
+    "similarityFunction": "dot_product",
+    "vectorEncoding": "FLOAT32",
+    "hnswM": "16"
+  },
+  "similarity": {
+    "responseHeader": {
+      "status": 0,
+      "QTime": 0
+    },
+    "similarity": {
+      "class": "org.apache.solr.search.similarities.SchemaSimilarityFactory"
+    }
+  }
+}

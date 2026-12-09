@@ -1,0 +1,55 @@
+{
+  "processors": 10,
+  "jre": {
+    "vendor": "Eclipse Adoptium",
+    "version": "21.0.13.1"
+  },
+  "spec": {
+    "name": "Java Platform API Specification",
+    "vendor": "Oracle Corporation",
+    "version": "21"
+  },
+  "vm": {
+    "name": "OpenJDK 64-Bit Server VM",
+    "vendor": "Eclipse Adoptium",
+    "version": "21.0.13.1+2-LTS"
+  },
+  "jmx": {
+    "classpath": "start.jar",
+    "startTime": "2026-12-09T19:52:57.672Z",
+    "upTimeMS": 142273,
+    "commandLineArgs": [
+      "-Xms2g",
+      "-Xmx2g",
+      "-XX:+UseG1GC",
+      "-XX:+PerfDisableSharedMem",
+      "-XX:+ParallelRefProcEnabled",
+      "-XX:MaxGCPauseMillis=250",
+      "-XX:+UseLargePages",
+      "-XX:+AlwaysPreTouch",
+      "-XX:+ExplicitGCInvokesConcurrent",
+      "-XX:-OmitStackTraceInFastThrow",
+      "-XX:+CrashOnOutOfMemoryError",
+      "-XX:ErrorFile=/var/solr/logs/jvm_crash_%p.log",
+      "--add-modules=jdk.incubator.vector",
+      "-XX:+UseG1GC",
+      "-XX:MaxGCPauseMillis=200",
+      "--add-modules=jdk.incubator.vector"
+    ]
+  },
+  "memory": {
+    "free": "1.9 GB",
+    "total": "2 GB",
+    "max": "2 GB",
+    "used": "113.5 MB (%5.5)",
+    "raw": {
+      "max": 2147483648,
+      "used%": 5.544305220246315,
+      "free": 2028420600,
+      "total": 2147483648,
+      "used": 119063048
+    }
+  },
+  "name": "Eclipse Adoptium OpenJDK 64-Bit Server VM",
+  "version": "21.0.13.1 21.0.13.1+2-LTS"
+}

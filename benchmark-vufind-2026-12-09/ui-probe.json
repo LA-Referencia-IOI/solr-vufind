@@ -1,0 +1,23 @@
+{
+  "supplemental": true,
+  "measured_at": "2026-12-09T20:18:03.029Z",
+  "url": "http://localhost/vufind/Combined/Results?lookfor=aprendizagem+baseada+em+projetos+no+ensino+m%C3%A9dio",
+  "page_status": 200,
+  "stage": "ready",
+  "navigation_to_terminal_ms": 6519.89999999851,
+  "panels": [
+    {
+      "id": "SemanticSearch",
+      "status": 200,
+      "headers_ms": 1112.91,
+      "total_ms": 1116.564
+    },
+    {
+      "id": "HybridSearch",
+      "status": 200,
+      "headers_ms": 1107.527,
+      "total_ms": 1116.4
+    }
+  ],
+  "error": null
+}

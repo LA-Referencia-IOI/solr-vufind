@@ -1,0 +1,3756 @@
+{
+  "started_at": "2026-12-09T16:55:24.602-03:00",
+  "ended_at": "2026-12-09T16:55:31.457-03:00",
+  "rows": [
+    {
+      "executionId": "A1-9.11-pt01",
+      "sequence": 1,
+      "queryId": "pt01",
+      "text": "aprendizagem baseada em projetos no ensino médio",
+      "language": "pt",
+      "version": "9.11",
+      "solrVersion": "9.11.0",
+      "core": "biblio",
+      "mode": "semantic",
+      "parser": "knn",
+      "block": "A1",
+      "round": 1,
+      "topK": 50,
+      "minReturn": null,
+      "minTraverse": null,
+      "rows": 10,
+      "start": 0,
+      "started_at": "2026-12-09T16:55:24.602-03:00",
+      "qtime_ms": 1116,
+      "qtime_all_ms": 1408,
+      "primary_http_ms": 1146.988,
+      "http_ms": 1445.767,
+      "num_found": 50,
+      "num_found_exact": true,
+      "returned": 10,
+      "response_bytes": 121435,
+      "http_status": 200,
+      "partial_results": false,
+      "success": true,
+      "timeout": false,
+      "error": null,
+      "request_sha256s": [
+        "f26c27cdf071894eaa960a02492108c1fe459d035d9acec9e8ebbaf65e1c8f5b",
+        "21f1074cdc0379d16db325114faa902519b1a18c5cf46ea0f75a784b43443c93"
+      ],
+      "num_found_subqueries": null,
+      "returned_ids": [
+        "CRUZ_d2830e4f5e9e9b77c0d89173a0b3ffd8",
+        "UFMG_a8eb6d56158a0f1b65c74fa6d598f15d",
+        "UFMG_3b3b616a7a3868476a7ba09f6bc1d14c",
+        "UFMG_2202a83cd64f92e66ea74be3624389d6",
+        "UFMG_841dccb05543ca09e0ebec6abf061669",
+        "UFMG_c9307ba1603da50a506b3febd4b550a4",
+        "UFRN_05cb8c1b5d95fd6821350990c64ea249",
+        "UFPE_88c331ea25aaa2088809278276b7173d",
+        "UFRN_aed1c80f49fb709d088de32b34259610",
+        "UFPE_aff7e3a6b8ea9f75de5fbace2e59403c"
+      ],
+      "calls": [
+        {
+          "http_status": 200,
+          "http_ms": 1146.988,
+          "response_bytes": 119741,
+          "started_at": "2026-12-09T16:55:24.602-03:00",
+          "error": null,
+          "timeout": false,
+          "qtime_ms": 1116,
+          "handler": "/solr/biblio/select",
+          "request_sha256": "f26c27cdf071894eaa960a02492108c1fe459d035d9acec9e8ebbaf65e1c8f5b",
+          "partial_results": false,
+          "num_found": 50,
+          "num_found_exact": true,
+          "returned": 10,
+          "documents": [
+            {
+              "id": "CRUZ_d2830e4f5e9e9b77c0d89173a0b3ffd8",
+              "score": 0.92582035
+            },
+            {
+              "id": "UFMG_a8eb6d56158a0f1b65c74fa6d598f15d",
+              "score": 0.92473745
+            },
+            {
+              "id": "UFMG_3b3b616a7a3868476a7ba09f6bc1d14c",
+              "score": 0.91446126
+            },
+            {
+              "id": "UFMG_2202a83cd64f92e66ea74be3624389d6",
+              "score": 0.9102615
+            },
+            {
+              "id": "UFMG_841dccb05543ca09e0ebec6abf061669",
+              "score": 0.9102615
+            },
+            {
+              "id": "UFMG_c9307ba1603da50a506b3febd4b550a4",
+              "score": 0.90850246
+            },
+            {
+              "id": "UFRN_05cb8c1b5d95fd6821350990c64ea249",
+              "score": 0.90827936
+            },
+            {
+              "id": "UFPE_88c331ea25aaa2088809278276b7173d",
+              "score": 0.9068698
+            },
+            {
+              "id": "UFRN_aed1c80f49fb709d088de32b34259610",
+              "score": 0.9051366
+            },
+            {
+              "id": "UFPE_aff7e3a6b8ea9f75de5fbace2e59403c",
+              "score": 0.9048408
+            }
+          ]
+        },
+        {
+          "http_status": 200,
+          "http_ms": 298.779,
+          "response_bytes": 1694,
+          "started_at": "2026-12-09T16:55:25.750-03:00",
+          "error": null,
+          "timeout": false,
+          "qtime_ms": 292,
+          "handler": "/solr/biblio/select",
+          "request_sha256": "21f1074cdc0379d16db325114faa902519b1a18c5cf46ea0f75a784b43443c93",
+          "partial_results": false,
+          "num_found": 42,
+          "num_found_exact": true,
+          "returned": 0,
+          "documents": []
+        }
+      ]
+    },
+    {
+      "executionId": "A1-10.1-pt01",
+      "sequence": 2,
+      "queryId": "pt01",
+      "text": "aprendizagem baseada em projetos no ensino médio",
+      "language": "pt",
+      "version": "10.1",
+      "solrVersion": "10.1.0",
+      "core": "biblio",
+      "mode": "semantic",
+      "parser": "knn",
+      "block": "A1",
+      "round": 1,
+      "topK": 50,
+      "minReturn": null,
+      "minTraverse": null,
+      "rows": 10,
+      "start": 0,
+      "started_at": "2026-12-09T16:55:26.049-03:00",
+      "qtime_ms": 574,
+      "qtime_all_ms": 943,
+      "primary_http_ms": 618.586,
+      "http_ms": 998.486,
+      "num_found": 50,
+      "num_found_exact": true,
+      "returned": 10,
+      "response_bytes": 118624,
+      "http_status": 200,
+      "partial_results": false,
+      "success": true,
+      "timeout": false,
+      "error": null,
+      "request_sha256s": [
+        "f26c27cdf071894eaa960a02492108c1fe459d035d9acec9e8ebbaf65e1c8f5b",
+        "21f1074cdc0379d16db325114faa902519b1a18c5cf46ea0f75a784b43443c93"
+      ],
+      "num_found_subqueries": null,
+      "returned_ids": [
+        "CRUZ_d2830e4f5e9e9b77c0d89173a0b3ffd8",
+        "UFMG_a8eb6d56158a0f1b65c74fa6d598f15d",
+        "UFMG_3b3b616a7a3868476a7ba09f6bc1d14c",
+        "UFMG_2202a83cd64f92e66ea74be3624389d6",
+        "UFMG_841dccb05543ca09e0ebec6abf061669",
+        "UFMG_c9307ba1603da50a506b3febd4b550a4",
+        "UFRN_05cb8c1b5d95fd6821350990c64ea249",
+        "UFPE_88c331ea25aaa2088809278276b7173d",
+        "UFRN_aed1c80f49fb709d088de32b34259610",
+        "UFRN_b16d0c14ca9d63c048cc189ce7e4435f"
+      ],
+      "calls": [
+        {
+          "http_status": 200,
+          "http_ms": 618.586,
+          "response_bytes": 116823,
+          "started_at": "2026-12-09T16:55:26.049-03:00",
+          "error": null,
+          "timeout": false,
+          "qtime_ms": 574,
+          "handler": "/solr/biblio/select",
+          "request_sha256": "f26c27cdf071894eaa960a02492108c1fe459d035d9acec9e8ebbaf65e1c8f5b",
+          "partial_results": false,
+          "num_found": 50,
+          "num_found_exact": true,
+          "returned": 10,
+          "documents": [
+            {
+              "id": "CRUZ_d2830e4f5e9e9b77c0d89173a0b3ffd8",
+              "score": 0.9257804
+            },
+            {
+              "id": "UFMG_a8eb6d56158a0f1b65c74fa6d598f15d",
+              "score": 0.924631
+            },
+            {
+              "id": "UFMG_3b3b616a7a3868476a7ba09f6bc1d14c",
+              "score": 0.9144616
+            },
+            {
+              "id": "UFMG_2202a83cd64f92e66ea74be3624389d6",
+              "score": 0.91060853
+            },
+            {
+              "id": "UFMG_841dccb05543ca09e0ebec6abf061669",
+              "score": 0.91024625
+            },
+            {
+              "id": "UFMG_c9307ba1603da50a506b3febd4b550a4",
+              "score": 0.90846384
+            },
+            {
+              "id": "UFRN_05cb8c1b5d95fd6821350990c64ea249",
+              "score": 0.9082285
+            },
+            {
+              "id": "UFPE_88c331ea25aaa2088809278276b7173d",
+              "score": 0.90679693
+            },
+            {
+              "id": "UFRN_aed1c80f49fb709d088de32b34259610",
+              "score": 0.90541756
+            },
+            {
+              "id": "UFRN_b16d0c14ca9d63c048cc189ce7e4435f",
+              "score": 0.90498525
+            }
+          ]
+        },
+        {
+          "http_status": 200,
+          "http_ms": 379.9,
+          "response_bytes": 1801,
+          "started_at": "2026-12-09T16:55:26.668-03:00",
+          "error": null,
+          "timeout": false,
+          "qtime_ms": 369,
+          "handler": "/solr/biblio/select",
+          "request_sha256": "21f1074cdc0379d16db325114faa902519b1a18c5cf46ea0f75a784b43443c93",
+          "partial_results": false,
+          "num_found": 42,
+          "num_found_exact": true,
+          "returned": 0,
+          "documents": []
+        }
+      ]
+    },
+    {
+      "executionId": "A1-10.1-pt02",
+      "sequence": 3,
+      "queryId": "pt02",
+      "text": "habitação social e segregação urbana nas metrópoles brasileiras",
+      "language": "pt",
+      "version": "10.1",
+      "solrVersion": "10.1.0",
+      "core": "biblio",
+      "mode": "semantic",
+      "parser": "knn",
+      "block": "A1",
+      "round": 1,
+      "topK": 50,
+      "minReturn": null,
+      "minTraverse": null,
+      "rows": 10,
+      "start": 0,
+      "started_at": "2026-12-09T16:55:27.048-03:00",
+      "qtime_ms": 93,
+      "qtime_all_ms": 269,
+      "primary_http_ms": 114.335,
+      "http_ms": 300.707,
+      "num_found": 50,
+      "num_found_exact": true,
+      "returned": 10,
+      "response_bytes": 118901,
+      "http_status": 200,
+      "partial_results": false,
+      "success": true,
+      "timeout": false,
+      "error": null,
+      "request_sha256s": [
+        "ab3c0ece66559dfff566e8d079481c408a8793a7e9891d4d247916269a27d363",
+        "d919612bded7291c6ed4a86bcf2f19bd7f71eafc4a10331e0e36dcf45853af1f"
+      ],
+      "num_found_subqueries": null,
+      "returned_ids": [
+        "UFMG_67ad5cca68f4e9517ae6b0d2c7eb9f9d",
+        "UFMG_a826d56af52990857cd78e6d72b8a268",
+        "UFMG_8201fb49af5368d89071625cab64a32e",
+        "UFMG_41c5379237cacf04ee87bab8676247e1",
+        "UFMG_8d75d3f40ee765c115f1c32176d5eb9b",
+        "CRUZ_848fa99032bbd18db9f653904809ccdc",
+        "UFPE_dfc267740da5eb903479361c7aae6972",
+        "UFRN_501e042d779998fd61e372f8a7e6d788",
+        "UFRN_e855cf73cf66e906ee56660bf213e550",
+        "UFMG_dc933ed9bd1c66e1986343c2f44eb4b3"
+      ],
+      "calls": [
+        {
+          "http_status": 200,
+          "http_ms": 114.335,
+          "response_bytes": 116770,
+          "started_at": "2026-12-09T16:55:27.048-03:00",
+          "error": null,
+          "timeout": false,
+          "qtime_ms": 93,
+          "handler": "/solr/biblio/select",
+          "request_sha256": "ab3c0ece66559dfff566e8d079481c408a8793a7e9891d4d247916269a27d363",
+          "partial_results": false,
+          "num_found": 50,
+          "num_found_exact": true,
+          "returned": 10,
+          "documents": [
+            {
+              "id": "UFMG_67ad5cca68f4e9517ae6b0d2c7eb9f9d",
+              "score": 0.93139035
+            },
+            {
+              "id": "UFMG_a826d56af52990857cd78e6d72b8a268",
+              "score": 0.92378473
+            },
+            {
+              "id": "UFMG_8201fb49af5368d89071625cab64a32e",
+              "score": 0.91706073
+            },
+            {
+              "id": "UFMG_41c5379237cacf04ee87bab8676247e1",
+              "score": 0.91665506
+            },
+            {
+              "id": "UFMG_8d75d3f40ee765c115f1c32176d5eb9b",
+              "score": 0.91657376
+            },
+            {
+              "id": "CRUZ_848fa99032bbd18db9f653904809ccdc",
+              "score": 0.9163674
+            },
+            {
+              "id": "UFPE_dfc267740da5eb903479361c7aae6972",
+              "score": 0.9156452
+            },
+            {
+              "id": "UFRN_501e042d779998fd61e372f8a7e6d788",
+              "score": 0.910535
+            },
+            {
+              "id": "UFRN_e855cf73cf66e906ee56660bf213e550",
+              "score": 0.9096262
+            },
+            {
+              "id": "UFMG_dc933ed9bd1c66e1986343c2f44eb4b3",
+              "score": 0.9085984
+            }
+          ]
+        },
+        {
+          "http_status": 200,
+          "http_ms": 186.372,
+          "response_bytes": 2131,
+          "started_at": "2026-12-09T16:55:27.163-03:00",
+          "error": null,
+          "timeout": false,
+          "qtime_ms": 176,
+          "handler": "/solr/biblio/select",
+          "request_sha256": "d919612bded7291c6ed4a86bcf2f19bd7f71eafc4a10331e0e36dcf45853af1f",
+          "partial_results": false,
+          "num_found": 1,
+          "num_found_exact": true,
+          "returned": 0,
+          "documents": []
+        }
+      ]
+    },
+    {
+      "executionId": "A1-9.11-pt02",
+      "sequence": 4,
+      "queryId": "pt02",
+      "text": "habitação social e segregação urbana nas metrópoles brasileiras",
+      "language": "pt",
+      "version": "9.11",
+      "solrVersion": "9.11.0",
+      "core": "biblio",
+      "mode": "semantic",
+      "parser": "knn",
+      "block": "A1",
+      "round": 1,
+      "topK": 50,
+      "minReturn": null,
+      "minTraverse": null,
+      "rows": 10,
+      "start": 0,
+      "started_at": "2026-12-09T16:55:27.350-03:00",
+      "qtime_ms": 502,
+      "qtime_all_ms": 693,
+      "primary_http_ms": 543.942,
+      "http_ms": 741.751,
+      "num_found": 50,
+      "num_found_exact": true,
+      "returned": 10,
+      "response_bytes": 105967,
+      "http_status": 200,
+      "partial_results": false,
+      "success": true,
+      "timeout": false,
+      "error": null,
+      "request_sha256s": [
+        "ab3c0ece66559dfff566e8d079481c408a8793a7e9891d4d247916269a27d363",
+        "d919612bded7291c6ed4a86bcf2f19bd7f71eafc4a10331e0e36dcf45853af1f"
+      ],
+      "num_found_subqueries": null,
+      "returned_ids": [
+        "UFMG_67ad5cca68f4e9517ae6b0d2c7eb9f9d",
+        "UFMG_a826d56af52990857cd78e6d72b8a268",
+        "UFMG_8201fb49af5368d89071625cab64a32e",
+        "UFMG_41c5379237cacf04ee87bab8676247e1",
+        "UFMG_8d75d3f40ee765c115f1c32176d5eb9b",
+        "CRUZ_848fa99032bbd18db9f653904809ccdc",
+        "UFRN_501e042d779998fd61e372f8a7e6d788",
+        "UFRN_e855cf73cf66e906ee56660bf213e550",
+        "UFRN_283d6d065be56682d03fc155965fb615",
+        "UFMG_dc933ed9bd1c66e1986343c2f44eb4b3"
+      ],
+      "calls": [
+        {
+          "http_status": 200,
+          "http_ms": 543.942,
+          "response_bytes": 104033,
+          "started_at": "2026-12-09T16:55:27.350-03:00",
+          "error": null,
+          "timeout": false,
+          "qtime_ms": 502,
+          "handler": "/solr/biblio/select",
+          "request_sha256": "ab3c0ece66559dfff566e8d079481c408a8793a7e9891d4d247916269a27d363",
+          "partial_results": false,
+          "num_found": 50,
+          "num_found_exact": true,
+          "returned": 10,
+          "documents": [
+            {
+              "id": "UFMG_67ad5cca68f4e9517ae6b0d2c7eb9f9d",
+              "score": 0.9312763
+            },
+            {
+              "id": "UFMG_a826d56af52990857cd78e6d72b8a268",
+              "score": 0.92352426
+            },
+            {
+              "id": "UFMG_8201fb49af5368d89071625cab64a32e",
+              "score": 0.91705376
+            },
+            {
+              "id": "UFMG_41c5379237cacf04ee87bab8676247e1",
+              "score": 0.9165445
+            },
+            {
+              "id": "UFMG_8d75d3f40ee765c115f1c32176d5eb9b",
+              "score": 0.9165189
+            },
+            {
+              "id": "CRUZ_848fa99032bbd18db9f653904809ccdc",
+              "score": 0.91605055
+            },
+            {
+              "id": "UFRN_501e042d779998fd61e372f8a7e6d788",
+              "score": 0.9104966
+            },
+            {
+              "id": "UFRN_e855cf73cf66e906ee56660bf213e550",
+              "score": 0.9096143
+            },
+            {
+              "id": "UFRN_283d6d065be56682d03fc155965fb615",
+              "score": 0.9085131
+            },
+            {
+              "id": "UFMG_dc933ed9bd1c66e1986343c2f44eb4b3",
+              "score": 0.9084414
+            }
+          ]
+        },
+        {
+          "http_status": 200,
+          "http_ms": 197.809,
+          "response_bytes": 1934,
+          "started_at": "2026-12-09T16:55:27.895-03:00",
+          "error": null,
+          "timeout": false,
+          "qtime_ms": 191,
+          "handler": "/solr/biblio/select",
+          "request_sha256": "d919612bded7291c6ed4a86bcf2f19bd7f71eafc4a10331e0e36dcf45853af1f",
+          "partial_results": false,
+          "num_found": 1,
+          "num_found_exact": true,
+          "returned": 0,
+          "documents": []
+        }
+      ]
+    },
+    {
+      "executionId": "A1-9.11-pt03",
+      "sequence": 5,
+      "queryId": "pt03",
+      "text": "ciência aberta",
+      "language": "pt",
+      "version": "9.11",
+      "solrVersion": "9.11.0",
+      "core": "biblio",
+      "mode": "semantic",
+      "parser": "knn",
+      "block": "A1",
+      "round": 1,
+      "topK": 50,
+      "minReturn": null,
+      "minTraverse": null,
+      "rows": 10,
+      "start": 0,
+      "started_at": "2026-12-09T16:55:28.093-03:00",
+      "qtime_ms": 220,
+      "qtime_all_ms": 278,
+      "primary_http_ms": 231.371,
+      "http_ms": 295.185,
+      "num_found": 50,
+      "num_found_exact": true,
+      "returned": 10,
+      "response_bytes": 97807,
+      "http_status": 200,
+      "partial_results": false,
+      "success": true,
+      "timeout": false,
+      "error": null,
+      "request_sha256s": [
+        "42b9b05b4fef80560960dc32f724bc33077bde881bd800ce6a8b2b635b470635",
+        "22e25fea7ed3154d7d936cc6745afedd43649c01418143b510c7e2c344db85ff"
+      ],
+      "num_found_subqueries": null,
+      "returned_ids": [
+        "CRUZ_42c6fdb8529f976b690af938f97b1fe1",
+        "CRUZ_c4c3b8a9fbb35de018869aed46733021",
+        "CRUZ_b9265bd29619f555fbef7c2c18ed8bf5",
+        "CRUZ_243aa39b81b514cb722f3036f93b7ad4",
+        "CRUZ_4cd85e18a01cc12374afb0f4e5051347",
+        "CRUZ_7e5ede57c05206a755b28a468ba0faf7",
+        "CRUZ_fb9a219efd94bfc1eb447026f061c18b",
+        "CRUZ_81dde82d177fe2c1cffc0c0fcac3d6e1",
+        "CRUZ_a2b343f21baae5740debd8177785504a",
+        "CRUZ_21afae06f4567f2f83e3dd622f80e7c1"
+      ],
+      "calls": [
+        {
+          "http_status": 200,
+          "http_ms": 231.371,
+          "response_bytes": 96236,
+          "started_at": "2026-12-09T16:55:28.093-03:00",
+          "error": null,
+          "timeout": false,
+          "qtime_ms": 220,
+          "handler": "/solr/biblio/select",
+          "request_sha256": "42b9b05b4fef80560960dc32f724bc33077bde881bd800ce6a8b2b635b470635",
+          "partial_results": false,
+          "num_found": 50,
+          "num_found_exact": true,
+          "returned": 10,
+          "documents": [
+            {
+              "id": "CRUZ_42c6fdb8529f976b690af938f97b1fe1",
+              "score": 0.9588607
+            },
+            {
+              "id": "CRUZ_c4c3b8a9fbb35de018869aed46733021",
+              "score": 0.9588607
+            },
+            {
+              "id": "CRUZ_b9265bd29619f555fbef7c2c18ed8bf5",
+              "score": 0.95574105
+            },
+            {
+              "id": "CRUZ_243aa39b81b514cb722f3036f93b7ad4",
+              "score": 0.95281744
+            },
+            {
+              "id": "CRUZ_4cd85e18a01cc12374afb0f4e5051347",
+              "score": 0.9527999
+            },
+            {
+              "id": "CRUZ_7e5ede57c05206a755b28a468ba0faf7",
+              "score": 0.9521102
+            },
+            {
+              "id": "CRUZ_fb9a219efd94bfc1eb447026f061c18b",
+              "score": 0.95098406
+            },
+            {
+              "id": "CRUZ_81dde82d177fe2c1cffc0c0fcac3d6e1",
+              "score": 0.9504837
+            },
+            {
+              "id": "CRUZ_a2b343f21baae5740debd8177785504a",
+              "score": 0.94750583
+            },
+            {
+              "id": "CRUZ_21afae06f4567f2f83e3dd622f80e7c1",
+              "score": 0.9469472
+            }
+          ]
+        },
+        {
+          "http_status": 200,
+          "http_ms": 63.814,
+          "response_bytes": 1571,
+          "started_at": "2026-12-09T16:55:28.325-03:00",
+          "error": null,
+          "timeout": false,
+          "qtime_ms": 58,
+          "handler": "/solr/biblio/select",
+          "request_sha256": "22e25fea7ed3154d7d936cc6745afedd43649c01418143b510c7e2c344db85ff",
+          "partial_results": false,
+          "num_found": 1734,
+          "num_found_exact": true,
+          "returned": 0,
+          "documents": []
+        }
+      ]
+    },
+    {
+      "executionId": "A1-10.1-pt03",
+      "sequence": 6,
+      "queryId": "pt03",
+      "text": "ciência aberta",
+      "language": "pt",
+      "version": "10.1",
+      "solrVersion": "10.1.0",
+      "core": "biblio",
+      "mode": "semantic",
+      "parser": "knn",
+      "block": "A1",
+      "round": 1,
+      "topK": 50,
+      "minReturn": null,
+      "minTraverse": null,
+      "rows": 10,
+      "start": 0,
+      "started_at": "2026-12-09T16:55:28.389-03:00",
+      "qtime_ms": 33,
+      "qtime_all_ms": 96,
+      "primary_http_ms": 46.722,
+      "http_ms": 117.648,
+      "num_found": 50,
+      "num_found_exact": true,
+      "returned": 10,
+      "response_bytes": 105937,
+      "http_status": 200,
+      "partial_results": false,
+      "success": true,
+      "timeout": false,
+      "error": null,
+      "request_sha256s": [
+        "42b9b05b4fef80560960dc32f724bc33077bde881bd800ce6a8b2b635b470635",
+        "22e25fea7ed3154d7d936cc6745afedd43649c01418143b510c7e2c344db85ff"
+      ],
+      "num_found_subqueries": null,
+      "returned_ids": [
+        "CRUZ_42c6fdb8529f976b690af938f97b1fe1",
+        "CRUZ_c4c3b8a9fbb35de018869aed46733021",
+        "CRUZ_b9265bd29619f555fbef7c2c18ed8bf5",
+        "CRUZ_4cd85e18a01cc12374afb0f4e5051347",
+        "CRUZ_243aa39b81b514cb722f3036f93b7ad4",
+        "CRUZ_7e5ede57c05206a755b28a468ba0faf7",
+        "CRUZ_fb9a219efd94bfc1eb447026f061c18b",
+        "CRUZ_81dde82d177fe2c1cffc0c0fcac3d6e1",
+        "CRUZ_a2b343f21baae5740debd8177785504a",
+        "CRUZ_21afae06f4567f2f83e3dd622f80e7c1"
+      ],
+      "calls": [
+        {
+          "http_status": 200,
+          "http_ms": 46.722,
+          "response_bytes": 104277,
+          "started_at": "2026-12-09T16:55:28.389-03:00",
+          "error": null,
+          "timeout": false,
+          "qtime_ms": 33,
+          "handler": "/solr/biblio/select",
+          "request_sha256": "42b9b05b4fef80560960dc32f724bc33077bde881bd800ce6a8b2b635b470635",
+          "partial_results": false,
+          "num_found": 50,
+          "num_found_exact": true,
+          "returned": 10,
+          "documents": [
+            {
+              "id": "CRUZ_42c6fdb8529f976b690af938f97b1fe1",
+              "score": 0.9588415
+            },
+            {
+              "id": "CRUZ_c4c3b8a9fbb35de018869aed46733021",
+              "score": 0.9588415
+            },
+            {
+              "id": "CRUZ_b9265bd29619f555fbef7c2c18ed8bf5",
+              "score": 0.95594704
+            },
+            {
+              "id": "CRUZ_4cd85e18a01cc12374afb0f4e5051347",
+              "score": 0.9528237
+            },
+            {
+              "id": "CRUZ_243aa39b81b514cb722f3036f93b7ad4",
+              "score": 0.9527606
+            },
+            {
+              "id": "CRUZ_7e5ede57c05206a755b28a468ba0faf7",
+              "score": 0.95201665
+            },
+            {
+              "id": "CRUZ_fb9a219efd94bfc1eb447026f061c18b",
+              "score": 0.9511932
+            },
+            {
+              "id": "CRUZ_81dde82d177fe2c1cffc0c0fcac3d6e1",
+              "score": 0.95043397
+            },
+            {
+              "id": "CRUZ_a2b343f21baae5740debd8177785504a",
+              "score": 0.9472013
+            },
+            {
+              "id": "CRUZ_21afae06f4567f2f83e3dd622f80e7c1",
+              "score": 0.9468799
+            }
+          ]
+        },
+        {
+          "http_status": 200,
+          "http_ms": 70.926,
+          "response_bytes": 1660,
+          "started_at": "2026-12-09T16:55:28.437-03:00",
+          "error": null,
+          "timeout": false,
+          "qtime_ms": 63,
+          "handler": "/solr/biblio/select",
+          "request_sha256": "22e25fea7ed3154d7d936cc6745afedd43649c01418143b510c7e2c344db85ff",
+          "partial_results": false,
+          "num_found": 1734,
+          "num_found_exact": true,
+          "returned": 0,
+          "documents": []
+        }
+      ]
+    },
+    {
+      "executionId": "A1-10.1-pt04",
+      "sequence": 7,
+      "queryId": "pt04",
+      "text": "alfabetização no ensino fundamental",
+      "language": "pt",
+      "version": "10.1",
+      "solrVersion": "10.1.0",
+      "core": "biblio",
+      "mode": "semantic",
+      "parser": "knn",
+      "block": "A1",
+      "round": 1,
+      "topK": 50,
+      "minReturn": null,
+      "minTraverse": null,
+      "rows": 10,
+      "start": 0,
+      "started_at": "2026-12-09T16:55:28.508-03:00",
+      "qtime_ms": 14,
+      "qtime_all_ms": 96,
+      "primary_http_ms": 26.957,
+      "http_ms": 114.316,
+      "num_found": 50,
+      "num_found_exact": true,
+      "returned": 10,
+      "response_bytes": 93042,
+      "http_status": 200,
+      "partial_results": false,
+      "success": true,
+      "timeout": false,
+      "error": null,
+      "request_sha256s": [
+        "5a061f58b6ec4293f57b1591736edf35e9e79eed096fd4690b96c7d4b675193a",
+        "cb111701dbd173dc7de1a09b1806b499fd08d1ed17c2629ab473da08f664c28d"
+      ],
+      "num_found_subqueries": null,
+      "returned_ids": [
+        "UFRN_6d7b9293c2d2434dcfdfa431b221e649",
+        "UFRN_41895222b5376dae3ebdb5e6887062a8",
+        "UFRN_51d1af0ea9dc8767f984e61a97770fab",
+        "UFRN_5864ca3a65c1d9f921f33ab500088ea6",
+        "UFRN_2d4edfe7aafdc7ed2644a31562d1886c",
+        "UFRN_32a72ae470f52a44830c2b7ff157425c",
+        "UFMG_b053bef4670aa8cb8994d1aeacdd0989",
+        "UFRN_8054de0149dcfaa2de4ddbc0a7c75755",
+        "UFRN_992b01715b87693f3d68f921b958c20a",
+        "UFMG_2a41db6dc3f183deeffef187aef426a0"
+      ],
+      "calls": [
+        {
+          "http_status": 200,
+          "http_ms": 26.957,
+          "response_bytes": 91854,
+          "started_at": "2026-12-09T16:55:28.508-03:00",
+          "error": null,
+          "timeout": false,
+          "qtime_ms": 14,
+          "handler": "/solr/biblio/select",
+          "request_sha256": "5a061f58b6ec4293f57b1591736edf35e9e79eed096fd4690b96c7d4b675193a",
+          "partial_results": false,
+          "num_found": 50,
+          "num_found_exact": true,
+          "returned": 10,
+          "documents": [
+            {
+              "id": "UFRN_6d7b9293c2d2434dcfdfa431b221e649",
+              "score": 0.9564326
+            },
+            {
+              "id": "UFRN_41895222b5376dae3ebdb5e6887062a8",
+              "score": 0.95506525
+            },
+            {
+              "id": "UFRN_51d1af0ea9dc8767f984e61a97770fab",
+              "score": 0.9517777
+            },
+            {
+              "id": "UFRN_5864ca3a65c1d9f921f33ab500088ea6",
+              "score": 0.9496292
+            },
+            {
+              "id": "UFRN_2d4edfe7aafdc7ed2644a31562d1886c",
+              "score": 0.94906616
+            },
+            {
+              "id": "UFRN_32a72ae470f52a44830c2b7ff157425c",
+              "score": 0.94830406
+            },
+            {
+              "id": "UFMG_b053bef4670aa8cb8994d1aeacdd0989",
+              "score": 0.9469429
+            },
+            {
+              "id": "UFRN_8054de0149dcfaa2de4ddbc0a7c75755",
+              "score": 0.944731
+            },
+            {
+              "id": "UFRN_992b01715b87693f3d68f921b958c20a",
+              "score": 0.94447327
+            },
+            {
+              "id": "UFMG_2a41db6dc3f183deeffef187aef426a0",
+              "score": 0.94313395
+            }
+          ]
+        },
+        {
+          "http_status": 200,
+          "http_ms": 87.359,
+          "response_bytes": 1188,
+          "started_at": "2026-12-09T16:55:28.535-03:00",
+          "error": null,
+          "timeout": false,
+          "qtime_ms": 82,
+          "handler": "/solr/biblio/select",
+          "request_sha256": "cb111701dbd173dc7de1a09b1806b499fd08d1ed17c2629ab473da08f664c28d",
+          "partial_results": false,
+          "num_found": 525,
+          "num_found_exact": true,
+          "returned": 0,
+          "documents": []
+        }
+      ]
+    },
+    {
+      "executionId": "A1-9.11-pt04",
+      "sequence": 8,
+      "queryId": "pt04",
+      "text": "alfabetização no ensino fundamental",
+      "language": "pt",
+      "version": "9.11",
+      "solrVersion": "9.11.0",
+      "core": "biblio",
+      "mode": "semantic",
+      "parser": "knn",
+      "block": "A1",
+      "round": 1,
+      "topK": 50,
+      "minReturn": null,
+      "minTraverse": null,
+      "rows": 10,
+      "start": 0,
+      "started_at": "2026-12-09T16:55:28.623-03:00",
+      "qtime_ms": 294,
+      "qtime_all_ms": 341,
+      "primary_http_ms": 322.393,
+      "http_ms": 375.794,
+      "num_found": 50,
+      "num_found_exact": true,
+      "returned": 10,
+      "response_bytes": 86194,
+      "http_status": 200,
+      "partial_results": false,
+      "success": true,
+      "timeout": false,
+      "error": null,
+      "request_sha256s": [
+        "5a061f58b6ec4293f57b1591736edf35e9e79eed096fd4690b96c7d4b675193a",
+        "cb111701dbd173dc7de1a09b1806b499fd08d1ed17c2629ab473da08f664c28d"
+      ],
+      "num_found_subqueries": null,
+      "returned_ids": [
+        "UFRN_6d7b9293c2d2434dcfdfa431b221e649",
+        "UFRN_41895222b5376dae3ebdb5e6887062a8",
+        "UFRN_51d1af0ea9dc8767f984e61a97770fab",
+        "UFRN_5864ca3a65c1d9f921f33ab500088ea6",
+        "UFRN_2d4edfe7aafdc7ed2644a31562d1886c",
+        "UFRN_32a72ae470f52a44830c2b7ff157425c",
+        "UFMG_b053bef4670aa8cb8994d1aeacdd0989",
+        "UFRN_8054de0149dcfaa2de4ddbc0a7c75755",
+        "UFRN_992b01715b87693f3d68f921b958c20a",
+        "UFMG_2a41db6dc3f183deeffef187aef426a0"
+      ],
+      "calls": [
+        {
+          "http_status": 200,
+          "http_ms": 322.393,
+          "response_bytes": 85006,
+          "started_at": "2026-12-09T16:55:28.623-03:00",
+          "error": null,
+          "timeout": false,
+          "qtime_ms": 294,
+          "handler": "/solr/biblio/select",
+          "request_sha256": "5a061f58b6ec4293f57b1591736edf35e9e79eed096fd4690b96c7d4b675193a",
+          "partial_results": false,
+          "num_found": 50,
+          "num_found_exact": true,
+          "returned": 10,
+          "documents": [
+            {
+              "id": "UFRN_6d7b9293c2d2434dcfdfa431b221e649",
+              "score": 0.9562506
+            },
+            {
+              "id": "UFRN_41895222b5376dae3ebdb5e6887062a8",
+              "score": 0.95527667
+            },
+            {
+              "id": "UFRN_51d1af0ea9dc8767f984e61a97770fab",
+              "score": 0.9517852
+            },
+            {
+              "id": "UFRN_5864ca3a65c1d9f921f33ab500088ea6",
+              "score": 0.9496582
+            },
+            {
+              "id": "UFRN_2d4edfe7aafdc7ed2644a31562d1886c",
+              "score": 0.9493532
+            },
+            {
+              "id": "UFRN_32a72ae470f52a44830c2b7ff157425c",
+              "score": 0.94848114
+            },
+            {
+              "id": "UFMG_b053bef4670aa8cb8994d1aeacdd0989",
+              "score": 0.9469881
+            },
+            {
+              "id": "UFRN_8054de0149dcfaa2de4ddbc0a7c75755",
+              "score": 0.9449889
+            },
+            {
+              "id": "UFRN_992b01715b87693f3d68f921b958c20a",
+              "score": 0.9445539
+            },
+            {
+              "id": "UFMG_2a41db6dc3f183deeffef187aef426a0",
+              "score": 0.9432921
+            }
+          ]
+        },
+        {
+          "http_status": 200,
+          "http_ms": 53.401,
+          "response_bytes": 1188,
+          "started_at": "2026-12-09T16:55:28.946-03:00",
+          "error": null,
+          "timeout": false,
+          "qtime_ms": 47,
+          "handler": "/solr/biblio/select",
+          "request_sha256": "cb111701dbd173dc7de1a09b1806b499fd08d1ed17c2629ab473da08f664c28d",
+          "partial_results": false,
+          "num_found": 525,
+          "num_found_exact": true,
+          "returned": 0,
+          "documents": []
+        }
+      ]
+    },
+    {
+      "executionId": "A1-9.11-pt05",
+      "sequence": 9,
+      "queryId": "pt05",
+      "text": "restauração florestal no bioma amazônico",
+      "language": "pt",
+      "version": "9.11",
+      "solrVersion": "9.11.0",
+      "core": "biblio",
+      "mode": "semantic",
+      "parser": "knn",
+      "block": "A1",
+      "round": 1,
+      "topK": 50,
+      "minReturn": null,
+      "minTraverse": null,
+      "rows": 10,
+      "start": 0,
+      "started_at": "2026-12-09T16:55:28.999-03:00",
+      "qtime_ms": 234,
+      "qtime_all_ms": 290,
+      "primary_http_ms": 247.501,
+      "http_ms": 309.287,
+      "num_found": 50,
+      "num_found_exact": true,
+      "returned": 10,
+      "response_bytes": 118857,
+      "http_status": 200,
+      "partial_results": false,
+      "success": true,
+      "timeout": false,
+      "error": null,
+      "request_sha256s": [
+        "714f12bcc83761c5e07e9d9c648fa7ac90ca24ba2b37c16b55238d02f1fda617",
+        "e0416bb5db41ce04965eaa3031d9b17e7a680f9ea48bc448c452b0bc3134b9ba"
+      ],
+      "num_found_subqueries": null,
+      "returned_ids": [
+        "UFMG_a6f93c129cb9cf41d8201130c3b4197d",
+        "UFRN_0d775bd1a9c7f4de7570a866cbb540f2",
+        "UFMG_83d83bd08f56f8ee19e96287a727535b",
+        "UFMG_780a84a45a586e7420ad809090b94039",
+        "UFMG_72853990d970e607aa112755dc704d62",
+        "UFMG_ab8a6ec8de46abf990ddc33c372c9bee",
+        "UFMG_10172348407c265921c5a5052d6e63ea",
+        "UFMG_2ccc5be6ae14832b84fe0bdea0710394",
+        "UFRN_6a75a9db421e263c2bb5e71eb27f2421",
+        "UFRN_60965c22181c07dd4ee4d2a060917a07"
+      ],
+      "calls": [
+        {
+          "http_status": 200,
+          "http_ms": 247.501,
+          "response_bytes": 117415,
+          "started_at": "2026-12-09T16:55:28.999-03:00",
+          "error": null,
+          "timeout": false,
+          "qtime_ms": 234,
+          "handler": "/solr/biblio/select",
+          "request_sha256": "714f12bcc83761c5e07e9d9c648fa7ac90ca24ba2b37c16b55238d02f1fda617",
+          "partial_results": false,
+          "num_found": 50,
+          "num_found_exact": true,
+          "returned": 10,
+          "documents": [
+            {
+              "id": "UFMG_a6f93c129cb9cf41d8201130c3b4197d",
+              "score": 0.9211854
+            },
+            {
+              "id": "UFRN_0d775bd1a9c7f4de7570a866cbb540f2",
+              "score": 0.91686666
+            },
+            {
+              "id": "UFMG_83d83bd08f56f8ee19e96287a727535b",
+              "score": 0.91048056
+            },
+            {
+              "id": "UFMG_780a84a45a586e7420ad809090b94039",
+              "score": 0.9099425
+            },
+            {
+              "id": "UFMG_72853990d970e607aa112755dc704d62",
+              "score": 0.9079857
+            },
+            {
+              "id": "UFMG_ab8a6ec8de46abf990ddc33c372c9bee",
+              "score": 0.9055881
+            },
+            {
+              "id": "UFMG_10172348407c265921c5a5052d6e63ea",
+              "score": 0.9054412
+            },
+            {
+              "id": "UFMG_2ccc5be6ae14832b84fe0bdea0710394",
+              "score": 0.904977
+            },
+            {
+              "id": "UFRN_6a75a9db421e263c2bb5e71eb27f2421",
+              "score": 0.9045294
+            },
+            {
+              "id": "UFRN_60965c22181c07dd4ee4d2a060917a07",
+              "score": 0.90448326
+            }
+          ]
+        },
+        {
+          "http_status": 200,
+          "http_ms": 61.786,
+          "response_bytes": 1442,
+          "started_at": "2026-12-09T16:55:29.248-03:00",
+          "error": null,
+          "timeout": false,
+          "qtime_ms": 56,
+          "handler": "/solr/biblio/select",
+          "request_sha256": "e0416bb5db41ce04965eaa3031d9b17e7a680f9ea48bc448c452b0bc3134b9ba",
+          "partial_results": false,
+          "num_found": 0,
+          "num_found_exact": true,
+          "returned": 0,
+          "documents": []
+        }
+      ]
+    },
+    {
+      "executionId": "A1-10.1-pt05",
+      "sequence": 10,
+      "queryId": "pt05",
+      "text": "restauração florestal no bioma amazônico",
+      "language": "pt",
+      "version": "10.1",
+      "solrVersion": "10.1.0",
+      "core": "biblio",
+      "mode": "semantic",
+      "parser": "knn",
+      "block": "A1",
+      "round": 1,
+      "topK": 50,
+      "minReturn": null,
+      "minTraverse": null,
+      "rows": 10,
+      "start": 0,
+      "started_at": "2026-12-09T16:55:29.310-03:00",
+      "qtime_ms": 33,
+      "qtime_all_ms": 104,
+      "primary_http_ms": 252.013,
+      "http_ms": 332.567,
+      "num_found": 50,
+      "num_found_exact": true,
+      "returned": 10,
+      "response_bytes": 126875,
+      "http_status": 200,
+      "partial_results": false,
+      "success": true,
+      "timeout": false,
+      "error": null,
+      "request_sha256s": [
+        "714f12bcc83761c5e07e9d9c648fa7ac90ca24ba2b37c16b55238d02f1fda617",
+        "e0416bb5db41ce04965eaa3031d9b17e7a680f9ea48bc448c452b0bc3134b9ba"
+      ],
+      "num_found_subqueries": null,
+      "returned_ids": [
+        "UFMG_a6f93c129cb9cf41d8201130c3b4197d",
+        "UFRN_0d775bd1a9c7f4de7570a866cbb540f2",
+        "UFMG_83d83bd08f56f8ee19e96287a727535b",
+        "UFMG_780a84a45a586e7420ad809090b94039",
+        "UFMG_72853990d970e607aa112755dc704d62",
+        "UFMG_10172348407c265921c5a5052d6e63ea",
+        "UFMG_ab8a6ec8de46abf990ddc33c372c9bee",
+        "UFMG_2ccc5be6ae14832b84fe0bdea0710394",
+        "UFRN_6a75a9db421e263c2bb5e71eb27f2421",
+        "UFRN_60965c22181c07dd4ee4d2a060917a07"
+      ],
+      "calls": [
+        {
+          "http_status": 200,
+          "http_ms": 252.013,
+          "response_bytes": 124878,
+          "started_at": "2026-12-09T16:55:29.310-03:00",
+          "error": null,
+          "timeout": false,
+          "qtime_ms": 33,
+          "handler": "/solr/biblio/select",
+          "request_sha256": "714f12bcc83761c5e07e9d9c648fa7ac90ca24ba2b37c16b55238d02f1fda617",
+          "partial_results": false,
+          "num_found": 50,
+          "num_found_exact": true,
+          "returned": 10,
+          "documents": [
+            {
+              "id": "UFMG_a6f93c129cb9cf41d8201130c3b4197d",
+              "score": 0.9213728
+            },
+            {
+              "id": "UFRN_0d775bd1a9c7f4de7570a866cbb540f2",
+              "score": 0.9168589
+            },
+            {
+              "id": "UFMG_83d83bd08f56f8ee19e96287a727535b",
+              "score": 0.9106934
+            },
+            {
+              "id": "UFMG_780a84a45a586e7420ad809090b94039",
+              "score": 0.909829
+            },
+            {
+              "id": "UFMG_72853990d970e607aa112755dc704d62",
+              "score": 0.907927
+            },
+            {
+              "id": "UFMG_10172348407c265921c5a5052d6e63ea",
+              "score": 0.9053935
+            },
+            {
+              "id": "UFMG_ab8a6ec8de46abf990ddc33c372c9bee",
+              "score": 0.90536475
+            },
+            {
+              "id": "UFMG_2ccc5be6ae14832b84fe0bdea0710394",
+              "score": 0.90485215
+            },
+            {
+              "id": "UFRN_6a75a9db421e263c2bb5e71eb27f2421",
+              "score": 0.9046445
+            },
+            {
+              "id": "UFRN_60965c22181c07dd4ee4d2a060917a07",
+              "score": 0.9044582
+            }
+          ]
+        },
+        {
+          "http_status": 200,
+          "http_ms": 80.554,
+          "response_bytes": 1997,
+          "started_at": "2026-12-09T16:55:29.563-03:00",
+          "error": null,
+          "timeout": false,
+          "qtime_ms": 71,
+          "handler": "/solr/biblio/select",
+          "request_sha256": "e0416bb5db41ce04965eaa3031d9b17e7a680f9ea48bc448c452b0bc3134b9ba",
+          "partial_results": false,
+          "num_found": 0,
+          "num_found_exact": true,
+          "returned": 0,
+          "documents": []
+        }
+      ]
+    },
+    {
+      "executionId": "A1-10.1-en01",
+      "sequence": 11,
+      "queryId": "en01",
+      "text": "project-based learning in high school",
+      "language": "en",
+      "version": "10.1",
+      "solrVersion": "10.1.0",
+      "core": "biblio",
+      "mode": "semantic",
+      "parser": "knn",
+      "block": "A1",
+      "round": 1,
+      "topK": 50,
+      "minReturn": null,
+      "minTraverse": null,
+      "rows": 10,
+      "start": 0,
+      "started_at": "2026-12-09T16:55:29.644-03:00",
+      "qtime_ms": 16,
+      "qtime_all_ms": 134,
+      "primary_http_ms": 231.148,
+      "http_ms": 356.431,
+      "num_found": 50,
+      "num_found_exact": true,
+      "returned": 10,
+      "response_bytes": 116802,
+      "http_status": 200,
+      "partial_results": false,
+      "success": true,
+      "timeout": false,
+      "error": null,
+      "request_sha256s": [
+        "c5ed0dc16a0ccfb6c8bdcdfc1c96e6483dad05896bd6fb40ccc0952089be2391",
+        "f8d0f4dad153d895f7e9b36148803cf319b5ddefbcb10f256f1d6379be4f0552"
+      ],
+      "num_found_subqueries": null,
+      "returned_ids": [
+        "UFMG_a8eb6d56158a0f1b65c74fa6d598f15d",
+        "UFMG_3b3b616a7a3868476a7ba09f6bc1d14c",
+        "CRUZ_d2830e4f5e9e9b77c0d89173a0b3ffd8",
+        "UFMG_2202a83cd64f92e66ea74be3624389d6",
+        "UFMG_841dccb05543ca09e0ebec6abf061669",
+        "UFRN_05cb8c1b5d95fd6821350990c64ea249",
+        "UFMG_8e215cb38216e6c1eeb761f1fc1ae0ff",
+        "UFMG_f58940039fa269d46b535d62ffdcd474",
+        "UFRN_684b4a24473f7f28dec2abddbd0f9771",
+        "UFRN_ef378f6055151f47ca48797146e339d5"
+      ],
+      "calls": [
+        {
+          "http_status": 200,
+          "http_ms": 231.148,
+          "response_bytes": 115433,
+          "started_at": "2026-12-09T16:55:29.644-03:00",
+          "error": null,
+          "timeout": false,
+          "qtime_ms": 16,
+          "handler": "/solr/biblio/select",
+          "request_sha256": "c5ed0dc16a0ccfb6c8bdcdfc1c96e6483dad05896bd6fb40ccc0952089be2391",
+          "partial_results": false,
+          "num_found": 50,
+          "num_found_exact": true,
+          "returned": 10,
+          "documents": [
+            {
+              "id": "UFMG_a8eb6d56158a0f1b65c74fa6d598f15d",
+              "score": 0.8982247
+            },
+            {
+              "id": "UFMG_3b3b616a7a3868476a7ba09f6bc1d14c",
+              "score": 0.89234304
+            },
+            {
+              "id": "CRUZ_d2830e4f5e9e9b77c0d89173a0b3ffd8",
+              "score": 0.8886872
+            },
+            {
+              "id": "UFMG_2202a83cd64f92e66ea74be3624389d6",
+              "score": 0.8876231
+            },
+            {
+              "id": "UFMG_841dccb05543ca09e0ebec6abf061669",
+              "score": 0.88686466
+            },
+            {
+              "id": "UFRN_05cb8c1b5d95fd6821350990c64ea249",
+              "score": 0.8822845
+            },
+            {
+              "id": "UFMG_8e215cb38216e6c1eeb761f1fc1ae0ff",
+              "score": 0.8810561
+            },
+            {
+              "id": "UFMG_f58940039fa269d46b535d62ffdcd474",
+              "score": 0.87993705
+            },
+            {
+              "id": "UFRN_684b4a24473f7f28dec2abddbd0f9771",
+              "score": 0.87940806
+            },
+            {
+              "id": "UFRN_ef378f6055151f47ca48797146e339d5",
+              "score": 0.8782498
+            }
+          ]
+        },
+        {
+          "http_status": 200,
+          "http_ms": 125.283,
+          "response_bytes": 1369,
+          "started_at": "2026-12-09T16:55:29.875-03:00",
+          "error": null,
+          "timeout": false,
+          "qtime_ms": 118,
+          "handler": "/solr/biblio/select",
+          "request_sha256": "f8d0f4dad153d895f7e9b36148803cf319b5ddefbcb10f256f1d6379be4f0552",
+          "partial_results": false,
+          "num_found": 132,
+          "num_found_exact": true,
+          "returned": 0,
+          "documents": []
+        }
+      ]
+    },
+    {
+      "executionId": "A1-9.11-en01",
+      "sequence": 12,
+      "queryId": "en01",
+      "text": "project-based learning in high school",
+      "language": "en",
+      "version": "9.11",
+      "solrVersion": "9.11.0",
+      "core": "biblio",
+      "mode": "semantic",
+      "parser": "knn",
+      "block": "A1",
+      "round": 1,
+      "topK": 50,
+      "minReturn": null,
+      "minTraverse": null,
+      "rows": 10,
+      "start": 0,
+      "started_at": "2026-12-09T16:55:30.001-03:00",
+      "qtime_ms": 63,
+      "qtime_all_ms": 121,
+      "primary_http_ms": 74.104,
+      "http_ms": 136.633,
+      "num_found": 50,
+      "num_found_exact": true,
+      "returned": 10,
+      "response_bytes": 109854,
+      "http_status": 200,
+      "partial_results": false,
+      "success": true,
+      "timeout": false,
+      "error": null,
+      "request_sha256s": [
+        "c5ed0dc16a0ccfb6c8bdcdfc1c96e6483dad05896bd6fb40ccc0952089be2391",
+        "f8d0f4dad153d895f7e9b36148803cf319b5ddefbcb10f256f1d6379be4f0552"
+      ],
+      "num_found_subqueries": null,
+      "returned_ids": [
+        "UFMG_a8eb6d56158a0f1b65c74fa6d598f15d",
+        "UFMG_3b3b616a7a3868476a7ba09f6bc1d14c",
+        "CRUZ_d2830e4f5e9e9b77c0d89173a0b3ffd8",
+        "UFMG_2202a83cd64f92e66ea74be3624389d6",
+        "UFMG_841dccb05543ca09e0ebec6abf061669",
+        "UFRN_05cb8c1b5d95fd6821350990c64ea249",
+        "UFMG_8e215cb38216e6c1eeb761f1fc1ae0ff",
+        "CRUZ_06b961b4ad43b2a7349b1aa83054a4d4",
+        "UFRN_684b4a24473f7f28dec2abddbd0f9771",
+        "UFMG_f58940039fa269d46b535d62ffdcd474"
+      ],
+      "calls": [
+        {
+          "http_status": 200,
+          "http_ms": 74.104,
+          "response_bytes": 108486,
+          "started_at": "2026-12-09T16:55:30.001-03:00",
+          "error": null,
+          "timeout": false,
+          "qtime_ms": 63,
+          "handler": "/solr/biblio/select",
+          "request_sha256": "c5ed0dc16a0ccfb6c8bdcdfc1c96e6483dad05896bd6fb40ccc0952089be2391",
+          "partial_results": false,
+          "num_found": 50,
+          "num_found_exact": true,
+          "returned": 10,
+          "documents": [
+            {
+              "id": "UFMG_a8eb6d56158a0f1b65c74fa6d598f15d",
+              "score": 0.89821935
+            },
+            {
+              "id": "UFMG_3b3b616a7a3868476a7ba09f6bc1d14c",
+              "score": 0.8923495
+            },
+            {
+              "id": "CRUZ_d2830e4f5e9e9b77c0d89173a0b3ffd8",
+              "score": 0.8888016
+            },
+            {
+              "id": "UFMG_2202a83cd64f92e66ea74be3624389d6",
+              "score": 0.8870223
+            },
+            {
+              "id": "UFMG_841dccb05543ca09e0ebec6abf061669",
+              "score": 0.8870223
+            },
+            {
+              "id": "UFRN_05cb8c1b5d95fd6821350990c64ea249",
+              "score": 0.8822699
+            },
+            {
+              "id": "UFMG_8e215cb38216e6c1eeb761f1fc1ae0ff",
+              "score": 0.88112104
+            },
+            {
+              "id": "CRUZ_06b961b4ad43b2a7349b1aa83054a4d4",
+              "score": 0.8800483
+            },
+            {
+              "id": "UFRN_684b4a24473f7f28dec2abddbd0f9771",
+              "score": 0.87968063
+            },
+            {
+              "id": "UFMG_f58940039fa269d46b535d62ffdcd474",
+              "score": 0.8796209
+            }
+          ]
+        },
+        {
+          "http_status": 200,
+          "http_ms": 62.529,
+          "response_bytes": 1368,
+          "started_at": "2026-12-09T16:55:30.076-03:00",
+          "error": null,
+          "timeout": false,
+          "qtime_ms": 58,
+          "handler": "/solr/biblio/select",
+          "request_sha256": "f8d0f4dad153d895f7e9b36148803cf319b5ddefbcb10f256f1d6379be4f0552",
+          "partial_results": false,
+          "num_found": 132,
+          "num_found_exact": true,
+          "returned": 0,
+          "documents": []
+        }
+      ]
+    },
+    {
+      "executionId": "A1-9.11-en02",
+      "sequence": 13,
+      "queryId": "en02",
+      "text": "social housing and urban segregation in Brazilian metropolitan areas",
+      "language": "en",
+      "version": "9.11",
+      "solrVersion": "9.11.0",
+      "core": "biblio",
+      "mode": "semantic",
+      "parser": "knn",
+      "block": "A1",
+      "round": 1,
+      "topK": 50,
+      "minReturn": null,
+      "minTraverse": null,
+      "rows": 10,
+      "start": 0,
+      "started_at": "2026-12-09T16:55:30.139-03:00",
+      "qtime_ms": 133,
+      "qtime_all_ms": 176,
+      "primary_http_ms": 142.874,
+      "http_ms": 190.859,
+      "num_found": 50,
+      "num_found_exact": true,
+      "returned": 10,
+      "response_bytes": 124851,
+      "http_status": 200,
+      "partial_results": false,
+      "success": true,
+      "timeout": false,
+      "error": null,
+      "request_sha256s": [
+        "cadd297c170497bba873f297b815ca74f6e98ce72ea3719901984ee1613c6ae5",
+        "80e5de5c655b6a3d0321d8d7be1fc2585b92e4aba079075c53cfb42a5efcbaff"
+      ],
+      "num_found_subqueries": null,
+      "returned_ids": [
+        "CRUZ_848fa99032bbd18db9f653904809ccdc",
+        "UFMG_67ad5cca68f4e9517ae6b0d2c7eb9f9d",
+        "CRUZ_6ba074551059ebc30289acbb3e230fba",
+        "CRUZ_c728ed3319cf9dcefc694ae11051bf69",
+        "CRUZ_3ae3a68255840ec62dd419e00ed7098c",
+        "CRUZ_aabb78a929b568f081660d0a6791463d",
+        "UFMG_0e4902db05e4bc37a228bdd9250f7a00",
+        "UFRN_1201646fad2aff3ab86eb8d7c18b18cc",
+        "UFMG_a74c42e0c44dc3525f4c6cb953d73458",
+        "UFRN_e855cf73cf66e906ee56660bf213e550"
+      ],
+      "calls": [
+        {
+          "http_status": 200,
+          "http_ms": 142.874,
+          "response_bytes": 123422,
+          "started_at": "2026-12-09T16:55:30.139-03:00",
+          "error": null,
+          "timeout": false,
+          "qtime_ms": 133,
+          "handler": "/solr/biblio/select",
+          "request_sha256": "cadd297c170497bba873f297b815ca74f6e98ce72ea3719901984ee1613c6ae5",
+          "partial_results": false,
+          "num_found": 50,
+          "num_found_exact": true,
+          "returned": 10,
+          "documents": [
+            {
+              "id": "CRUZ_848fa99032bbd18db9f653904809ccdc",
+              "score": 0.9365343
+            },
+            {
+              "id": "UFMG_67ad5cca68f4e9517ae6b0d2c7eb9f9d",
+              "score": 0.9237481
+            },
+            {
+              "id": "CRUZ_6ba074551059ebc30289acbb3e230fba",
+              "score": 0.9202436
+            },
+            {
+              "id": "CRUZ_c728ed3319cf9dcefc694ae11051bf69",
+              "score": 0.9194566
+            },
+            {
+              "id": "CRUZ_3ae3a68255840ec62dd419e00ed7098c",
+              "score": 0.91845465
+            },
+            {
+              "id": "CRUZ_aabb78a929b568f081660d0a6791463d",
+              "score": 0.9179372
+            },
+            {
+              "id": "UFMG_0e4902db05e4bc37a228bdd9250f7a00",
+              "score": 0.9174923
+            },
+            {
+              "id": "UFRN_1201646fad2aff3ab86eb8d7c18b18cc",
+              "score": 0.9174745
+            },
+            {
+              "id": "UFMG_a74c42e0c44dc3525f4c6cb953d73458",
+              "score": 0.9169568
+            },
+            {
+              "id": "UFRN_e855cf73cf66e906ee56660bf213e550",
+              "score": 0.91261756
+            }
+          ]
+        },
+        {
+          "http_status": 200,
+          "http_ms": 47.985,
+          "response_bytes": 1429,
+          "started_at": "2026-12-09T16:55:30.282-03:00",
+          "error": null,
+          "timeout": false,
+          "qtime_ms": 43,
+          "handler": "/solr/biblio/select",
+          "request_sha256": "80e5de5c655b6a3d0321d8d7be1fc2585b92e4aba079075c53cfb42a5efcbaff",
+          "partial_results": false,
+          "num_found": 5,
+          "num_found_exact": true,
+          "returned": 0,
+          "documents": []
+        }
+      ]
+    },
+    {
+      "executionId": "A1-10.1-en02",
+      "sequence": 14,
+      "queryId": "en02",
+      "text": "social housing and urban segregation in Brazilian metropolitan areas",
+      "language": "en",
+      "version": "10.1",
+      "solrVersion": "10.1.0",
+      "core": "biblio",
+      "mode": "semantic",
+      "parser": "knn",
+      "block": "A1",
+      "round": 1,
+      "topK": 50,
+      "minReturn": null,
+      "minTraverse": null,
+      "rows": 10,
+      "start": 0,
+      "started_at": "2026-12-09T16:55:30.331-03:00",
+      "qtime_ms": 21,
+      "qtime_all_ms": 69,
+      "primary_http_ms": 35.999,
+      "http_ms": 89.474,
+      "num_found": 50,
+      "num_found_exact": true,
+      "returned": 10,
+      "response_bytes": 135247,
+      "http_status": 200,
+      "partial_results": false,
+      "success": true,
+      "timeout": false,
+      "error": null,
+      "request_sha256s": [
+        "cadd297c170497bba873f297b815ca74f6e98ce72ea3719901984ee1613c6ae5",
+        "80e5de5c655b6a3d0321d8d7be1fc2585b92e4aba079075c53cfb42a5efcbaff"
+      ],
+      "num_found_subqueries": null,
+      "returned_ids": [
+        "CRUZ_848fa99032bbd18db9f653904809ccdc",
+        "UFMG_67ad5cca68f4e9517ae6b0d2c7eb9f9d",
+        "CRUZ_6ba074551059ebc30289acbb3e230fba",
+        "CRUZ_c728ed3319cf9dcefc694ae11051bf69",
+        "CRUZ_3ae3a68255840ec62dd419e00ed7098c",
+        "CRUZ_aabb78a929b568f081660d0a6791463d",
+        "UFMG_0e4902db05e4bc37a228bdd9250f7a00",
+        "UFRN_1201646fad2aff3ab86eb8d7c18b18cc",
+        "UFMG_a74c42e0c44dc3525f4c6cb953d73458",
+        "UFRN_e855cf73cf66e906ee56660bf213e550"
+      ],
+      "calls": [
+        {
+          "http_status": 200,
+          "http_ms": 35.999,
+          "response_bytes": 133375,
+          "started_at": "2026-12-09T16:55:30.331-03:00",
+          "error": null,
+          "timeout": false,
+          "qtime_ms": 21,
+          "handler": "/solr/biblio/select",
+          "request_sha256": "cadd297c170497bba873f297b815ca74f6e98ce72ea3719901984ee1613c6ae5",
+          "partial_results": false,
+          "num_found": 50,
+          "num_found_exact": true,
+          "returned": 10,
+          "documents": [
+            {
+              "id": "CRUZ_848fa99032bbd18db9f653904809ccdc",
+              "score": 0.93618655
+            },
+            {
+              "id": "UFMG_67ad5cca68f4e9517ae6b0d2c7eb9f9d",
+              "score": 0.92337084
+            },
+            {
+              "id": "CRUZ_6ba074551059ebc30289acbb3e230fba",
+              "score": 0.91952586
+            },
+            {
+              "id": "CRUZ_c728ed3319cf9dcefc694ae11051bf69",
+              "score": 0.91911584
+            },
+            {
+              "id": "CRUZ_3ae3a68255840ec62dd419e00ed7098c",
+              "score": 0.9180574
+            },
+            {
+              "id": "CRUZ_aabb78a929b568f081660d0a6791463d",
+              "score": 0.91797525
+            },
+            {
+              "id": "UFMG_0e4902db05e4bc37a228bdd9250f7a00",
+              "score": 0.91729605
+            },
+            {
+              "id": "UFRN_1201646fad2aff3ab86eb8d7c18b18cc",
+              "score": 0.91697824
+            },
+            {
+              "id": "UFMG_a74c42e0c44dc3525f4c6cb953d73458",
+              "score": 0.91668034
+            },
+            {
+              "id": "UFRN_e855cf73cf66e906ee56660bf213e550",
+              "score": 0.9124335
+            }
+          ]
+        },
+        {
+          "http_status": 200,
+          "http_ms": 53.475,
+          "response_bytes": 1872,
+          "started_at": "2026-12-09T16:55:30.367-03:00",
+          "error": null,
+          "timeout": false,
+          "qtime_ms": 48,
+          "handler": "/solr/biblio/select",
+          "request_sha256": "80e5de5c655b6a3d0321d8d7be1fc2585b92e4aba079075c53cfb42a5efcbaff",
+          "partial_results": false,
+          "num_found": 5,
+          "num_found_exact": true,
+          "returned": 0,
+          "documents": []
+        }
+      ]
+    },
+    {
+      "executionId": "A1-10.1-en03",
+      "sequence": 15,
+      "queryId": "en03",
+      "text": "open science",
+      "language": "en",
+      "version": "10.1",
+      "solrVersion": "10.1.0",
+      "core": "biblio",
+      "mode": "semantic",
+      "parser": "knn",
+      "block": "A1",
+      "round": 1,
+      "topK": 50,
+      "minReturn": null,
+      "minTraverse": null,
+      "rows": 10,
+      "start": 0,
+      "started_at": "2026-12-09T16:55:30.421-03:00",
+      "qtime_ms": 7,
+      "qtime_all_ms": 32,
+      "primary_http_ms": 13.397,
+      "http_ms": 43.406,
+      "num_found": 50,
+      "num_found_exact": true,
+      "returned": 10,
+      "response_bytes": 102520,
+      "http_status": 200,
+      "partial_results": false,
+      "success": true,
+      "timeout": false,
+      "error": null,
+      "request_sha256s": [
+        "b103eed2dcaa3cbee9721aa6289fb30b0fd043e9fde1c814bef583395d63b80c",
+        "2625957d17e6d3b8e858ea2a8914e7527872ea58732272ff0484faa11399acec"
+      ],
+      "num_found_subqueries": null,
+      "returned_ids": [
+        "CRUZ_4cd85e18a01cc12374afb0f4e5051347",
+        "CRUZ_42c6fdb8529f976b690af938f97b1fe1",
+        "CRUZ_c4c3b8a9fbb35de018869aed46733021",
+        "CRUZ_b9265bd29619f555fbef7c2c18ed8bf5",
+        "CRUZ_a2b343f21baae5740debd8177785504a",
+        "CRUZ_7e5ede57c05206a755b28a468ba0faf7",
+        "CRUZ_fb9a219efd94bfc1eb447026f061c18b",
+        "CRUZ_243aa39b81b514cb722f3036f93b7ad4",
+        "CRUZ_21afae06f4567f2f83e3dd622f80e7c1",
+        "CRUZ_324e463db0b15dda18aa60c801e51cc7"
+      ],
+      "calls": [
+        {
+          "http_status": 200,
+          "http_ms": 13.397,
+          "response_bytes": 101381,
+          "started_at": "2026-12-09T16:55:30.421-03:00",
+          "error": null,
+          "timeout": false,
+          "qtime_ms": 7,
+          "handler": "/solr/biblio/select",
+          "request_sha256": "b103eed2dcaa3cbee9721aa6289fb30b0fd043e9fde1c814bef583395d63b80c",
+          "partial_results": false,
+          "num_found": 50,
+          "num_found_exact": true,
+          "returned": 10,
+          "documents": [
+            {
+              "id": "CRUZ_4cd85e18a01cc12374afb0f4e5051347",
+              "score": 0.9273183
+            },
+            {
+              "id": "CRUZ_42c6fdb8529f976b690af938f97b1fe1",
+              "score": 0.923979
+            },
+            {
+              "id": "CRUZ_c4c3b8a9fbb35de018869aed46733021",
+              "score": 0.923979
+            },
+            {
+              "id": "CRUZ_b9265bd29619f555fbef7c2c18ed8bf5",
+              "score": 0.92376065
+            },
+            {
+              "id": "CRUZ_a2b343f21baae5740debd8177785504a",
+              "score": 0.920446
+            },
+            {
+              "id": "CRUZ_7e5ede57c05206a755b28a468ba0faf7",
+              "score": 0.9196129
+            },
+            {
+              "id": "CRUZ_fb9a219efd94bfc1eb447026f061c18b",
+              "score": 0.9186169
+            },
+            {
+              "id": "CRUZ_243aa39b81b514cb722f3036f93b7ad4",
+              "score": 0.9154711
+            },
+            {
+              "id": "CRUZ_21afae06f4567f2f83e3dd622f80e7c1",
+              "score": 0.91518295
+            },
+            {
+              "id": "CRUZ_324e463db0b15dda18aa60c801e51cc7",
+              "score": 0.91106975
+            }
+          ]
+        },
+        {
+          "http_status": 200,
+          "http_ms": 30.009,
+          "response_bytes": 1139,
+          "started_at": "2026-12-09T16:55:30.435-03:00",
+          "error": null,
+          "timeout": false,
+          "qtime_ms": 25,
+          "handler": "/solr/biblio/select",
+          "request_sha256": "2625957d17e6d3b8e858ea2a8914e7527872ea58732272ff0484faa11399acec",
+          "partial_results": false,
+          "num_found": 6477,
+          "num_found_exact": true,
+          "returned": 0,
+          "documents": []
+        }
+      ]
+    },
+    {
+      "executionId": "A1-9.11-en03",
+      "sequence": 16,
+      "queryId": "en03",
+      "text": "open science",
+      "language": "en",
+      "version": "9.11",
+      "solrVersion": "9.11.0",
+      "core": "biblio",
+      "mode": "semantic",
+      "parser": "knn",
+      "block": "A1",
+      "round": 1,
+      "topK": 50,
+      "minReturn": null,
+      "minTraverse": null,
+      "rows": 10,
+      "start": 0,
+      "started_at": "2026-12-09T16:55:30.466-03:00",
+      "qtime_ms": 75,
+      "qtime_all_ms": 142,
+      "primary_http_ms": 82.651,
+      "http_ms": 154.956,
+      "num_found": 50,
+      "num_found_exact": true,
+      "returned": 10,
+      "response_bytes": 94636,
+      "http_status": 200,
+      "partial_results": false,
+      "success": true,
+      "timeout": false,
+      "error": null,
+      "request_sha256s": [
+        "b103eed2dcaa3cbee9721aa6289fb30b0fd043e9fde1c814bef583395d63b80c",
+        "2625957d17e6d3b8e858ea2a8914e7527872ea58732272ff0484faa11399acec"
+      ],
+      "num_found_subqueries": null,
+      "returned_ids": [
+        "CRUZ_4cd85e18a01cc12374afb0f4e5051347",
+        "CRUZ_42c6fdb8529f976b690af938f97b1fe1",
+        "CRUZ_c4c3b8a9fbb35de018869aed46733021",
+        "CRUZ_b9265bd29619f555fbef7c2c18ed8bf5",
+        "CRUZ_a2b343f21baae5740debd8177785504a",
+        "CRUZ_7e5ede57c05206a755b28a468ba0faf7",
+        "CRUZ_fb9a219efd94bfc1eb447026f061c18b",
+        "CRUZ_243aa39b81b514cb722f3036f93b7ad4",
+        "CRUZ_21afae06f4567f2f83e3dd622f80e7c1",
+        "CRUZ_324e463db0b15dda18aa60c801e51cc7"
+      ],
+      "calls": [
+        {
+          "http_status": 200,
+          "http_ms": 82.651,
+          "response_bytes": 93497,
+          "started_at": "2026-12-09T16:55:30.466-03:00",
+          "error": null,
+          "timeout": false,
+          "qtime_ms": 75,
+          "handler": "/solr/biblio/select",
+          "request_sha256": "b103eed2dcaa3cbee9721aa6289fb30b0fd043e9fde1c814bef583395d63b80c",
+          "partial_results": false,
+          "num_found": 50,
+          "num_found_exact": true,
+          "returned": 10,
+          "documents": [
+            {
+              "id": "CRUZ_4cd85e18a01cc12374afb0f4e5051347",
+              "score": 0.9273706
+            },
+            {
+              "id": "CRUZ_42c6fdb8529f976b690af938f97b1fe1",
+              "score": 0.92415476
+            },
+            {
+              "id": "CRUZ_c4c3b8a9fbb35de018869aed46733021",
+              "score": 0.92415476
+            },
+            {
+              "id": "CRUZ_b9265bd29619f555fbef7c2c18ed8bf5",
+              "score": 0.9235
+            },
+            {
+              "id": "CRUZ_a2b343f21baae5740debd8177785504a",
+              "score": 0.9208041
+            },
+            {
+              "id": "CRUZ_7e5ede57c05206a755b28a468ba0faf7",
+              "score": 0.91952693
+            },
+            {
+              "id": "CRUZ_fb9a219efd94bfc1eb447026f061c18b",
+              "score": 0.9182987
+            },
+            {
+              "id": "CRUZ_243aa39b81b514cb722f3036f93b7ad4",
+              "score": 0.91534173
+            },
+            {
+              "id": "CRUZ_21afae06f4567f2f83e3dd622f80e7c1",
+              "score": 0.9150875
+            },
+            {
+              "id": "CRUZ_324e463db0b15dda18aa60c801e51cc7",
+              "score": 0.91087186
+            }
+          ]
+        },
+        {
+          "http_status": 200,
+          "http_ms": 72.305,
+          "response_bytes": 1139,
+          "started_at": "2026-12-09T16:55:30.549-03:00",
+          "error": null,
+          "timeout": false,
+          "qtime_ms": 67,
+          "handler": "/solr/biblio/select",
+          "request_sha256": "2625957d17e6d3b8e858ea2a8914e7527872ea58732272ff0484faa11399acec",
+          "partial_results": false,
+          "num_found": 6477,
+          "num_found_exact": true,
+          "returned": 0,
+          "documents": []
+        }
+      ]
+    },
+    {
+      "executionId": "A1-9.11-en04",
+      "sequence": 17,
+      "queryId": "en04",
+      "text": "literacy in elementary education",
+      "language": "en",
+      "version": "9.11",
+      "solrVersion": "9.11.0",
+      "core": "biblio",
+      "mode": "semantic",
+      "parser": "knn",
+      "block": "A1",
+      "round": 1,
+      "topK": 50,
+      "minReturn": null,
+      "minTraverse": null,
+      "rows": 10,
+      "start": 0,
+      "started_at": "2026-12-09T16:55:30.622-03:00",
+      "qtime_ms": 50,
+      "qtime_all_ms": 77,
+      "primary_http_ms": 57.769,
+      "http_ms": 89.443,
+      "num_found": 50,
+      "num_found_exact": true,
+      "returned": 10,
+      "response_bytes": 95191,
+      "http_status": 200,
+      "partial_results": false,
+      "success": true,
+      "timeout": false,
+      "error": null,
+      "request_sha256s": [
+        "f5448b047ff8b7b2446c025fc99e5934194219b13a4c8d6d65f942db6157b07b",
+        "fcdde86d40b797721b0e642fd6df143bd4ff109930d41f5d9c9c0a226284f1a2"
+      ],
+      "num_found_subqueries": null,
+      "returned_ids": [
+        "UFMG_2a41db6dc3f183deeffef187aef426a0",
+        "UFRN_78f6d7bb1512a2a4f00e539bcffd14ae",
+        "UFRN_32a72ae470f52a44830c2b7ff157425c",
+        "IBICT-1_765ee1869de47f8e8da60391db0306db",
+        "UFRN_9afa10e192dc793ce7ed6bff95dfa030",
+        "UFRN_c7b96a021fed88a18f087402d12861ea",
+        "UFRN_d5925b759c98c75c2eac41c2347b4b55",
+        "UFMG_014862eedd70ac2f65850c0b1116f561",
+        "UFRN_6d7b9293c2d2434dcfdfa431b221e649",
+        "UFRN_5864ca3a65c1d9f921f33ab500088ea6"
+      ],
+      "calls": [
+        {
+          "http_status": 200,
+          "http_ms": 57.769,
+          "response_bytes": 94013,
+          "started_at": "2026-12-09T16:55:30.622-03:00",
+          "error": null,
+          "timeout": false,
+          "qtime_ms": 50,
+          "handler": "/solr/biblio/select",
+          "request_sha256": "f5448b047ff8b7b2446c025fc99e5934194219b13a4c8d6d65f942db6157b07b",
+          "partial_results": false,
+          "num_found": 50,
+          "num_found_exact": true,
+          "returned": 10,
+          "documents": [
+            {
+              "id": "UFMG_2a41db6dc3f183deeffef187aef426a0",
+              "score": 0.9170048
+            },
+            {
+              "id": "UFRN_78f6d7bb1512a2a4f00e539bcffd14ae",
+              "score": 0.9161148
+            },
+            {
+              "id": "UFRN_32a72ae470f52a44830c2b7ff157425c",
+              "score": 0.9159652
+            },
+            {
+              "id": "IBICT-1_765ee1869de47f8e8da60391db0306db",
+              "score": 0.913742
+            },
+            {
+              "id": "UFRN_9afa10e192dc793ce7ed6bff95dfa030",
+              "score": 0.9123293
+            },
+            {
+              "id": "UFRN_c7b96a021fed88a18f087402d12861ea",
+              "score": 0.9116248
+            },
+            {
+              "id": "UFRN_d5925b759c98c75c2eac41c2347b4b55",
+              "score": 0.91135705
+            },
+            {
+              "id": "UFMG_014862eedd70ac2f65850c0b1116f561",
+              "score": 0.9112431
+            },
+            {
+              "id": "UFRN_6d7b9293c2d2434dcfdfa431b221e649",
+              "score": 0.91080904
+            },
+            {
+              "id": "UFRN_5864ca3a65c1d9f921f33ab500088ea6",
+              "score": 0.9107144
+            }
+          ]
+        },
+        {
+          "http_status": 200,
+          "http_ms": 31.674,
+          "response_bytes": 1178,
+          "started_at": "2026-12-09T16:55:30.680-03:00",
+          "error": null,
+          "timeout": false,
+          "qtime_ms": 27,
+          "handler": "/solr/biblio/select",
+          "request_sha256": "fcdde86d40b797721b0e642fd6df143bd4ff109930d41f5d9c9c0a226284f1a2",
+          "partial_results": false,
+          "num_found": 306,
+          "num_found_exact": true,
+          "returned": 0,
+          "documents": []
+        }
+      ]
+    },
+    {
+      "executionId": "A1-10.1-en04",
+      "sequence": 18,
+      "queryId": "en04",
+      "text": "literacy in elementary education",
+      "language": "en",
+      "version": "10.1",
+      "solrVersion": "10.1.0",
+      "core": "biblio",
+      "mode": "semantic",
+      "parser": "knn",
+      "block": "A1",
+      "round": 1,
+      "topK": 50,
+      "minReturn": null,
+      "minTraverse": null,
+      "rows": 10,
+      "start": 0,
+      "started_at": "2026-12-09T16:55:30.712-03:00",
+      "qtime_ms": 8,
+      "qtime_all_ms": 31,
+      "primary_http_ms": 18.571,
+      "http_ms": 46.754,
+      "num_found": 50,
+      "num_found_exact": true,
+      "returned": 10,
+      "response_bytes": 101967,
+      "http_status": 200,
+      "partial_results": false,
+      "success": true,
+      "timeout": false,
+      "error": null,
+      "request_sha256s": [
+        "f5448b047ff8b7b2446c025fc99e5934194219b13a4c8d6d65f942db6157b07b",
+        "fcdde86d40b797721b0e642fd6df143bd4ff109930d41f5d9c9c0a226284f1a2"
+      ],
+      "num_found_subqueries": null,
+      "returned_ids": [
+        "UFMG_2a41db6dc3f183deeffef187aef426a0",
+        "UFRN_78f6d7bb1512a2a4f00e539bcffd14ae",
+        "UFRN_32a72ae470f52a44830c2b7ff157425c",
+        "IBICT-1_765ee1869de47f8e8da60391db0306db",
+        "UFRN_9afa10e192dc793ce7ed6bff95dfa030",
+        "UFRN_c7b96a021fed88a18f087402d12861ea",
+        "UFMG_014862eedd70ac2f65850c0b1116f561",
+        "UFRN_d5925b759c98c75c2eac41c2347b4b55",
+        "UFRN_6d7b9293c2d2434dcfdfa431b221e649",
+        "UFRN_5864ca3a65c1d9f921f33ab500088ea6"
+      ],
+      "calls": [
+        {
+          "http_status": 200,
+          "http_ms": 18.571,
+          "response_bytes": 100789,
+          "started_at": "2026-12-09T16:55:30.712-03:00",
+          "error": null,
+          "timeout": false,
+          "qtime_ms": 8,
+          "handler": "/solr/biblio/select",
+          "request_sha256": "f5448b047ff8b7b2446c025fc99e5934194219b13a4c8d6d65f942db6157b07b",
+          "partial_results": false,
+          "num_found": 50,
+          "num_found_exact": true,
+          "returned": 10,
+          "documents": [
+            {
+              "id": "UFMG_2a41db6dc3f183deeffef187aef426a0",
+              "score": 0.9169203
+            },
+            {
+              "id": "UFRN_78f6d7bb1512a2a4f00e539bcffd14ae",
+              "score": 0.9160658
+            },
+            {
+              "id": "UFRN_32a72ae470f52a44830c2b7ff157425c",
+              "score": 0.9153625
+            },
+            {
+              "id": "IBICT-1_765ee1869de47f8e8da60391db0306db",
+              "score": 0.9137218
+            },
+            {
+              "id": "UFRN_9afa10e192dc793ce7ed6bff95dfa030",
+              "score": 0.9122902
+            },
+            {
+              "id": "UFRN_c7b96a021fed88a18f087402d12861ea",
+              "score": 0.91160893
+            },
+            {
+              "id": "UFMG_014862eedd70ac2f65850c0b1116f561",
+              "score": 0.91119385
+            },
+            {
+              "id": "UFRN_d5925b759c98c75c2eac41c2347b4b55",
+              "score": 0.9111693
+            },
+            {
+              "id": "UFRN_6d7b9293c2d2434dcfdfa431b221e649",
+              "score": 0.91080105
+            },
+            {
+              "id": "UFRN_5864ca3a65c1d9f921f33ab500088ea6",
+              "score": 0.9106654
+            }
+          ]
+        },
+        {
+          "http_status": 200,
+          "http_ms": 28.183,
+          "response_bytes": 1178,
+          "started_at": "2026-12-09T16:55:30.731-03:00",
+          "error": null,
+          "timeout": false,
+          "qtime_ms": 23,
+          "handler": "/solr/biblio/select",
+          "request_sha256": "fcdde86d40b797721b0e642fd6df143bd4ff109930d41f5d9c9c0a226284f1a2",
+          "partial_results": false,
+          "num_found": 306,
+          "num_found_exact": true,
+          "returned": 0,
+          "documents": []
+        }
+      ]
+    },
+    {
+      "executionId": "A1-10.1-en05",
+      "sequence": 19,
+      "queryId": "en05",
+      "text": "forest restoration in the Amazon biome",
+      "language": "en",
+      "version": "10.1",
+      "solrVersion": "10.1.0",
+      "core": "biblio",
+      "mode": "semantic",
+      "parser": "knn",
+      "block": "A1",
+      "round": 1,
+      "topK": 50,
+      "minReturn": null,
+      "minTraverse": null,
+      "rows": 10,
+      "start": 0,
+      "started_at": "2026-12-09T16:55:30.760-03:00",
+      "qtime_ms": 11,
+      "qtime_all_ms": 33,
+      "primary_http_ms": 21.905,
+      "http_ms": 48.942,
+      "num_found": 50,
+      "num_found_exact": true,
+      "returned": 10,
+      "response_bytes": 113929,
+      "http_status": 200,
+      "partial_results": false,
+      "success": true,
+      "timeout": false,
+      "error": null,
+      "request_sha256s": [
+        "f67619d1f53ec0e29434e43c4e079e5894d32c88c7d798ad3db2d49de37923ca",
+        "c81b238ded2f22ab7c152ddbb2ba1a5e0fd82ff83e984caea4342919203cba6f"
+      ],
+      "num_found_subqueries": null,
+      "returned_ids": [
+        "UFMG_60d647f13b7ddb89ef8a00a60ab55332",
+        "UFRN_6a75a9db421e263c2bb5e71eb27f2421",
+        "UFMG_3102964b9d813e7e05eff1d2c5ddd083",
+        "UFMG_b42387d43c67abc5fbf3850131cc85e7",
+        "UFMG_08d358df7698fdc841fe0ae43ac6f93b",
+        "UFMG_93ee693661b82e90bd1b24217fe014fa",
+        "CRUZ_63c47ba2a069ea2ff521de76b0284043",
+        "UFRN_d4ae9352e5fb0f521f701d02bda69b42",
+        "UFMG_d6cdff6d810e0e7edcbbb9fde8b2956e",
+        "CRUZ_4ee76d1c7f6c3be5ead472b1ce685870"
+      ],
+      "calls": [
+        {
+          "http_status": 200,
+          "http_ms": 21.905,
+          "response_bytes": 112550,
+          "started_at": "2026-12-09T16:55:30.760-03:00",
+          "error": null,
+          "timeout": false,
+          "qtime_ms": 11,
+          "handler": "/solr/biblio/select",
+          "request_sha256": "f67619d1f53ec0e29434e43c4e079e5894d32c88c7d798ad3db2d49de37923ca",
+          "partial_results": false,
+          "num_found": 50,
+          "num_found_exact": true,
+          "returned": 10,
+          "documents": [
+            {
+              "id": "UFMG_60d647f13b7ddb89ef8a00a60ab55332",
+              "score": 0.91591954
+            },
+            {
+              "id": "UFRN_6a75a9db421e263c2bb5e71eb27f2421",
+              "score": 0.9152324
+            },
+            {
+              "id": "UFMG_3102964b9d813e7e05eff1d2c5ddd083",
+              "score": 0.9144932
+            },
+            {
+              "id": "UFMG_b42387d43c67abc5fbf3850131cc85e7",
+              "score": 0.90916723
+            },
+            {
+              "id": "UFMG_08d358df7698fdc841fe0ae43ac6f93b",
+              "score": 0.9088732
+            },
+            {
+              "id": "UFMG_93ee693661b82e90bd1b24217fe014fa",
+              "score": 0.9042864
+            },
+            {
+              "id": "CRUZ_63c47ba2a069ea2ff521de76b0284043",
+              "score": 0.90416867
+            },
+            {
+              "id": "UFRN_d4ae9352e5fb0f521f701d02bda69b42",
+              "score": 0.9033294
+            },
+            {
+              "id": "UFMG_d6cdff6d810e0e7edcbbb9fde8b2956e",
+              "score": 0.90232813
+            },
+            {
+              "id": "CRUZ_4ee76d1c7f6c3be5ead472b1ce685870",
+              "score": 0.9005538
+            }
+          ]
+        },
+        {
+          "http_status": 200,
+          "http_ms": 27.037,
+          "response_bytes": 1379,
+          "started_at": "2026-12-09T16:55:30.782-03:00",
+          "error": null,
+          "timeout": false,
+          "qtime_ms": 22,
+          "handler": "/solr/biblio/select",
+          "request_sha256": "c81b238ded2f22ab7c152ddbb2ba1a5e0fd82ff83e984caea4342919203cba6f",
+          "partial_results": false,
+          "num_found": 3,
+          "num_found_exact": true,
+          "returned": 0,
+          "documents": []
+        }
+      ]
+    },
+    {
+      "executionId": "A1-9.11-en05",
+      "sequence": 20,
+      "queryId": "en05",
+      "text": "forest restoration in the Amazon biome",
+      "language": "en",
+      "version": "9.11",
+      "solrVersion": "9.11.0",
+      "core": "biblio",
+      "mode": "semantic",
+      "parser": "knn",
+      "block": "A1",
+      "round": 1,
+      "topK": 50,
+      "minReturn": null,
+      "minTraverse": null,
+      "rows": 10,
+      "start": 0,
+      "started_at": "2026-12-09T16:55:30.810-03:00",
+      "qtime_ms": 51,
+      "qtime_all_ms": 92,
+      "primary_http_ms": 62.539,
+      "http_ms": 108.283,
+      "num_found": 50,
+      "num_found_exact": true,
+      "returned": 10,
+      "response_bytes": 104675,
+      "http_status": 200,
+      "partial_results": false,
+      "success": true,
+      "timeout": false,
+      "error": null,
+      "request_sha256s": [
+        "f67619d1f53ec0e29434e43c4e079e5894d32c88c7d798ad3db2d49de37923ca",
+        "c81b238ded2f22ab7c152ddbb2ba1a5e0fd82ff83e984caea4342919203cba6f"
+      ],
+      "num_found_subqueries": null,
+      "returned_ids": [
+        "UFMG_60d647f13b7ddb89ef8a00a60ab55332",
+        "UFRN_6a75a9db421e263c2bb5e71eb27f2421",
+        "UFMG_3102964b9d813e7e05eff1d2c5ddd083",
+        "UFMG_b42387d43c67abc5fbf3850131cc85e7",
+        "UFMG_08d358df7698fdc841fe0ae43ac6f93b",
+        "UFMG_93ee693661b82e90bd1b24217fe014fa",
+        "CRUZ_63c47ba2a069ea2ff521de76b0284043",
+        "UFRN_d4ae9352e5fb0f521f701d02bda69b42",
+        "UFMG_d6cdff6d810e0e7edcbbb9fde8b2956e",
+        "CRUZ_4ee76d1c7f6c3be5ead472b1ce685870"
+      ],
+      "calls": [
+        {
+          "http_status": 200,
+          "http_ms": 62.539,
+          "response_bytes": 103296,
+          "started_at": "2026-12-09T16:55:30.810-03:00",
+          "error": null,
+          "timeout": false,
+          "qtime_ms": 51,
+          "handler": "/solr/biblio/select",
+          "request_sha256": "f67619d1f53ec0e29434e43c4e079e5894d32c88c7d798ad3db2d49de37923ca",
+          "partial_results": false,
+          "num_found": 50,
+          "num_found_exact": true,
+          "returned": 10,
+          "documents": [
+            {
+              "id": "UFMG_60d647f13b7ddb89ef8a00a60ab55332",
+              "score": 0.9159688
+            },
+            {
+              "id": "UFRN_6a75a9db421e263c2bb5e71eb27f2421",
+              "score": 0.91515976
+            },
+            {
+              "id": "UFMG_3102964b9d813e7e05eff1d2c5ddd083",
+              "score": 0.91440684
+            },
+            {
+              "id": "UFMG_b42387d43c67abc5fbf3850131cc85e7",
+              "score": 0.9090717
+            },
+            {
+              "id": "UFMG_08d358df7698fdc841fe0ae43ac6f93b",
+              "score": 0.9088931
+            },
+            {
+              "id": "UFMG_93ee693661b82e90bd1b24217fe014fa",
+              "score": 0.90439165
+            },
+            {
+              "id": "CRUZ_63c47ba2a069ea2ff521de76b0284043",
+              "score": 0.9043067
+            },
+            {
+              "id": "UFRN_d4ae9352e5fb0f521f701d02bda69b42",
+              "score": 0.9033779
+            },
+            {
+              "id": "UFMG_d6cdff6d810e0e7edcbbb9fde8b2956e",
+              "score": 0.9022071
+            },
+            {
+              "id": "CRUZ_4ee76d1c7f6c3be5ead472b1ce685870",
+              "score": 0.9006077
+            }
+          ]
+        },
+        {
+          "http_status": 200,
+          "http_ms": 45.744,
+          "response_bytes": 1379,
+          "started_at": "2026-12-09T16:55:30.873-03:00",
+          "error": null,
+          "timeout": false,
+          "qtime_ms": 41,
+          "handler": "/solr/biblio/select",
+          "request_sha256": "c81b238ded2f22ab7c152ddbb2ba1a5e0fd82ff83e984caea4342919203cba6f",
+          "partial_results": false,
+          "num_found": 3,
+          "num_found_exact": true,
+          "returned": 0,
+          "documents": []
+        }
+      ]
+    },
+    {
+      "executionId": "A1-9.11-es01",
+      "sequence": 21,
+      "queryId": "es01",
+      "text": "aprendizaje basado en proyectos en la educación secundaria",
+      "language": "es",
+      "version": "9.11",
+      "solrVersion": "9.11.0",
+      "core": "biblio",
+      "mode": "semantic",
+      "parser": "knn",
+      "block": "A1",
+      "round": 1,
+      "topK": 50,
+      "minReturn": null,
+      "minTraverse": null,
+      "rows": 10,
+      "start": 0,
+      "started_at": "2026-12-09T16:55:30.919-03:00",
+      "qtime_ms": 49,
+      "qtime_all_ms": 72,
+      "primary_http_ms": 55.441,
+      "http_ms": 83.689,
+      "num_found": 50,
+      "num_found_exact": true,
+      "returned": 10,
+      "response_bytes": 122668,
+      "http_status": 200,
+      "partial_results": false,
+      "success": true,
+      "timeout": false,
+      "error": null,
+      "request_sha256s": [
+        "bf37d939efb2a1e9607eac2242f0fa112fe928947bfd934ccb97ac41a08b7445",
+        "6e4a8d1fd0f1c085b4d07838601f239009e7ca879e79c524376047d758e40f21"
+      ],
+      "num_found_subqueries": null,
+      "returned_ids": [
+        "UFMG_a8eb6d56158a0f1b65c74fa6d598f15d",
+        "CRUZ_d2830e4f5e9e9b77c0d89173a0b3ffd8",
+        "UFPE_88c331ea25aaa2088809278276b7173d",
+        "UFMG_3b3b616a7a3868476a7ba09f6bc1d14c",
+        "UFRN_05cb8c1b5d95fd6821350990c64ea249",
+        "UFMG_2202a83cd64f92e66ea74be3624389d6",
+        "UFMG_841dccb05543ca09e0ebec6abf061669",
+        "UFMG_9a84079b65396e2c21d561bbb84655e3",
+        "UFRN_684b4a24473f7f28dec2abddbd0f9771",
+        "UFPE_aff7e3a6b8ea9f75de5fbace2e59403c"
+      ],
+      "calls": [
+        {
+          "http_status": 200,
+          "http_ms": 55.441,
+          "response_bytes": 120140,
+          "started_at": "2026-12-09T16:55:30.919-03:00",
+          "error": null,
+          "timeout": false,
+          "qtime_ms": 49,
+          "handler": "/solr/biblio/select",
+          "request_sha256": "bf37d939efb2a1e9607eac2242f0fa112fe928947bfd934ccb97ac41a08b7445",
+          "partial_results": false,
+          "num_found": 50,
+          "num_found_exact": true,
+          "returned": 10,
+          "documents": [
+            {
+              "id": "UFMG_a8eb6d56158a0f1b65c74fa6d598f15d",
+              "score": 0.89130646
+            },
+            {
+              "id": "CRUZ_d2830e4f5e9e9b77c0d89173a0b3ffd8",
+              "score": 0.8893915
+            },
+            {
+              "id": "UFPE_88c331ea25aaa2088809278276b7173d",
+              "score": 0.8772223
+            },
+            {
+              "id": "UFMG_3b3b616a7a3868476a7ba09f6bc1d14c",
+              "score": 0.8763965
+            },
+            {
+              "id": "UFRN_05cb8c1b5d95fd6821350990c64ea249",
+              "score": 0.874916
+            },
+            {
+              "id": "UFMG_2202a83cd64f92e66ea74be3624389d6",
+              "score": 0.8735119
+            },
+            {
+              "id": "UFMG_841dccb05543ca09e0ebec6abf061669",
+              "score": 0.8735119
+            },
+            {
+              "id": "UFMG_9a84079b65396e2c21d561bbb84655e3",
+              "score": 0.8732408
+            },
+            {
+              "id": "UFRN_684b4a24473f7f28dec2abddbd0f9771",
+              "score": 0.87240136
+            },
+            {
+              "id": "UFPE_aff7e3a6b8ea9f75de5fbace2e59403c",
+              "score": 0.8722461
+            }
+          ]
+        },
+        {
+          "http_status": 200,
+          "http_ms": 28.248,
+          "response_bytes": 2528,
+          "started_at": "2026-12-09T16:55:30.975-03:00",
+          "error": null,
+          "timeout": false,
+          "qtime_ms": 23,
+          "handler": "/solr/biblio/select",
+          "request_sha256": "6e4a8d1fd0f1c085b4d07838601f239009e7ca879e79c524376047d758e40f21",
+          "partial_results": false,
+          "num_found": 0,
+          "num_found_exact": true,
+          "returned": 0,
+          "documents": []
+        }
+      ]
+    },
+    {
+      "executionId": "A1-10.1-es01",
+      "sequence": 22,
+      "queryId": "es01",
+      "text": "aprendizaje basado en proyectos en la educación secundaria",
+      "language": "es",
+      "version": "10.1",
+      "solrVersion": "10.1.0",
+      "core": "biblio",
+      "mode": "semantic",
+      "parser": "knn",
+      "block": "A1",
+      "round": 1,
+      "topK": 50,
+      "minReturn": null,
+      "minTraverse": null,
+      "rows": 10,
+      "start": 0,
+      "started_at": "2026-12-09T16:55:31.004-03:00",
+      "qtime_ms": 15,
+      "qtime_all_ms": 49,
+      "primary_http_ms": 23.534,
+      "http_ms": 62.86,
+      "num_found": 50,
+      "num_found_exact": true,
+      "returned": 10,
+      "response_bytes": 129483,
+      "http_status": 200,
+      "partial_results": false,
+      "success": true,
+      "timeout": false,
+      "error": null,
+      "request_sha256s": [
+        "bf37d939efb2a1e9607eac2242f0fa112fe928947bfd934ccb97ac41a08b7445",
+        "6e4a8d1fd0f1c085b4d07838601f239009e7ca879e79c524376047d758e40f21"
+      ],
+      "num_found_subqueries": null,
+      "returned_ids": [
+        "UFMG_a8eb6d56158a0f1b65c74fa6d598f15d",
+        "CRUZ_d2830e4f5e9e9b77c0d89173a0b3ffd8",
+        "UFPE_88c331ea25aaa2088809278276b7173d",
+        "UFMG_3b3b616a7a3868476a7ba09f6bc1d14c",
+        "UFRN_05cb8c1b5d95fd6821350990c64ea249",
+        "UFMG_2202a83cd64f92e66ea74be3624389d6",
+        "UFMG_841dccb05543ca09e0ebec6abf061669",
+        "UFMG_9a84079b65396e2c21d561bbb84655e3",
+        "UFRN_684b4a24473f7f28dec2abddbd0f9771",
+        "UFPE_aff7e3a6b8ea9f75de5fbace2e59403c"
+      ],
+      "calls": [
+        {
+          "http_status": 200,
+          "http_ms": 23.534,
+          "response_bytes": 126632,
+          "started_at": "2026-12-09T16:55:31.004-03:00",
+          "error": null,
+          "timeout": false,
+          "qtime_ms": 15,
+          "handler": "/solr/biblio/select",
+          "request_sha256": "bf37d939efb2a1e9607eac2242f0fa112fe928947bfd934ccb97ac41a08b7445",
+          "partial_results": false,
+          "num_found": 50,
+          "num_found_exact": true,
+          "returned": 10,
+          "documents": [
+            {
+              "id": "UFMG_a8eb6d56158a0f1b65c74fa6d598f15d",
+              "score": 0.8913146
+            },
+            {
+              "id": "CRUZ_d2830e4f5e9e9b77c0d89173a0b3ffd8",
+              "score": 0.8894095
+            },
+            {
+              "id": "UFPE_88c331ea25aaa2088809278276b7173d",
+              "score": 0.8772805
+            },
+            {
+              "id": "UFMG_3b3b616a7a3868476a7ba09f6bc1d14c",
+              "score": 0.8762865
+            },
+            {
+              "id": "UFRN_05cb8c1b5d95fd6821350990c64ea249",
+              "score": 0.8747313
+            },
+            {
+              "id": "UFMG_2202a83cd64f92e66ea74be3624389d6",
+              "score": 0.87374735
+            },
+            {
+              "id": "UFMG_841dccb05543ca09e0ebec6abf061669",
+              "score": 0.8734679
+            },
+            {
+              "id": "UFMG_9a84079b65396e2c21d561bbb84655e3",
+              "score": 0.87315214
+            },
+            {
+              "id": "UFRN_684b4a24473f7f28dec2abddbd0f9771",
+              "score": 0.8721707
+            },
+            {
+              "id": "UFPE_aff7e3a6b8ea9f75de5fbace2e59403c",
+              "score": 0.87211275
+            }
+          ]
+        },
+        {
+          "http_status": 200,
+          "http_ms": 39.326,
+          "response_bytes": 2851,
+          "started_at": "2026-12-09T16:55:31.028-03:00",
+          "error": null,
+          "timeout": false,
+          "qtime_ms": 34,
+          "handler": "/solr/biblio/select",
+          "request_sha256": "6e4a8d1fd0f1c085b4d07838601f239009e7ca879e79c524376047d758e40f21",
+          "partial_results": false,
+          "num_found": 0,
+          "num_found_exact": true,
+          "returned": 0,
+          "documents": []
+        }
+      ]
+    },
+    {
+      "executionId": "A1-10.1-es02",
+      "sequence": 23,
+      "queryId": "es02",
+      "text": "vivienda social y segregación urbana en las metrópolis brasileñas",
+      "language": "es",
+      "version": "10.1",
+      "solrVersion": "10.1.0",
+      "core": "biblio",
+      "mode": "semantic",
+      "parser": "knn",
+      "block": "A1",
+      "round": 1,
+      "topK": 50,
+      "minReturn": null,
+      "minTraverse": null,
+      "rows": 10,
+      "start": 0,
+      "started_at": "2026-12-09T16:55:31.068-03:00",
+      "qtime_ms": 12,
+      "qtime_all_ms": 41,
+      "primary_http_ms": 20.623,
+      "http_ms": 54.057,
+      "num_found": 50,
+      "num_found_exact": true,
+      "returned": 10,
+      "response_bytes": 128432,
+      "http_status": 200,
+      "partial_results": false,
+      "success": true,
+      "timeout": false,
+      "error": null,
+      "request_sha256s": [
+        "f28797d8829b2a447432c1aac413ad1d84a00218d6dfab3ff294cf8a3718c201",
+        "180344cfcb56a97dd3cfeab16ad9eec6d6d84ed49587ce627db2a87f14c25916"
+      ],
+      "num_found_subqueries": null,
+      "returned_ids": [
+        "UFMG_67ad5cca68f4e9517ae6b0d2c7eb9f9d",
+        "CRUZ_848fa99032bbd18db9f653904809ccdc",
+        "UFRN_1201646fad2aff3ab86eb8d7c18b18cc",
+        "UFMG_41c5379237cacf04ee87bab8676247e1",
+        "UFMG_a826d56af52990857cd78e6d72b8a268",
+        "UFMG_9a96ac6bc7cfa88983c07c8211408741",
+        "UFRN_283d6d065be56682d03fc155965fb615",
+        "CRUZ_aabb78a929b568f081660d0a6791463d",
+        "UFPE_dfc267740da5eb903479361c7aae6972",
+        "UFMG_8201fb49af5368d89071625cab64a32e"
+      ],
+      "calls": [
+        {
+          "http_status": 200,
+          "http_ms": 20.623,
+          "response_bytes": 125687,
+          "started_at": "2026-12-09T16:55:31.068-03:00",
+          "error": null,
+          "timeout": false,
+          "qtime_ms": 12,
+          "handler": "/solr/biblio/select",
+          "request_sha256": "f28797d8829b2a447432c1aac413ad1d84a00218d6dfab3ff294cf8a3718c201",
+          "partial_results": false,
+          "num_found": 50,
+          "num_found_exact": true,
+          "returned": 10,
+          "documents": [
+            {
+              "id": "UFMG_67ad5cca68f4e9517ae6b0d2c7eb9f9d",
+              "score": 0.92150277
+            },
+            {
+              "id": "CRUZ_848fa99032bbd18db9f653904809ccdc",
+              "score": 0.91599464
+            },
+            {
+              "id": "UFRN_1201646fad2aff3ab86eb8d7c18b18cc",
+              "score": 0.90483814
+            },
+            {
+              "id": "UFMG_41c5379237cacf04ee87bab8676247e1",
+              "score": 0.9047195
+            },
+            {
+              "id": "UFMG_a826d56af52990857cd78e6d72b8a268",
+              "score": 0.9032936
+            },
+            {
+              "id": "UFMG_9a96ac6bc7cfa88983c07c8211408741",
+              "score": 0.9028543
+            },
+            {
+              "id": "UFRN_283d6d065be56682d03fc155965fb615",
+              "score": 0.9027927
+            },
+            {
+              "id": "CRUZ_aabb78a929b568f081660d0a6791463d",
+              "score": 0.90266776
+            },
+            {
+              "id": "UFPE_dfc267740da5eb903479361c7aae6972",
+              "score": 0.90202636
+            },
+            {
+              "id": "UFMG_8201fb49af5368d89071625cab64a32e",
+              "score": 0.9004345
+            }
+          ]
+        },
+        {
+          "http_status": 200,
+          "http_ms": 33.434,
+          "response_bytes": 2745,
+          "started_at": "2026-12-09T16:55:31.089-03:00",
+          "error": null,
+          "timeout": false,
+          "qtime_ms": 29,
+          "handler": "/solr/biblio/select",
+          "request_sha256": "180344cfcb56a97dd3cfeab16ad9eec6d6d84ed49587ce627db2a87f14c25916",
+          "partial_results": false,
+          "num_found": 0,
+          "num_found_exact": true,
+          "returned": 0,
+          "documents": []
+        }
+      ]
+    },
+    {
+      "executionId": "A1-9.11-es02",
+      "sequence": 24,
+      "queryId": "es02",
+      "text": "vivienda social y segregación urbana en las metrópolis brasileñas",
+      "language": "es",
+      "version": "9.11",
+      "solrVersion": "9.11.0",
+      "core": "biblio",
+      "mode": "semantic",
+      "parser": "knn",
+      "block": "A1",
+      "round": 1,
+      "topK": 50,
+      "minReturn": null,
+      "minTraverse": null,
+      "rows": 10,
+      "start": 0,
+      "started_at": "2026-12-09T16:55:31.123-03:00",
+      "qtime_ms": 30,
+      "qtime_all_ms": 63,
+      "primary_http_ms": 37.587,
+      "http_ms": 75.796,
+      "num_found": 50,
+      "num_found_exact": true,
+      "returned": 10,
+      "response_bytes": 118660,
+      "http_status": 200,
+      "partial_results": false,
+      "success": true,
+      "timeout": false,
+      "error": null,
+      "request_sha256s": [
+        "f28797d8829b2a447432c1aac413ad1d84a00218d6dfab3ff294cf8a3718c201",
+        "180344cfcb56a97dd3cfeab16ad9eec6d6d84ed49587ce627db2a87f14c25916"
+      ],
+      "num_found_subqueries": null,
+      "returned_ids": [
+        "UFMG_67ad5cca68f4e9517ae6b0d2c7eb9f9d",
+        "CRUZ_848fa99032bbd18db9f653904809ccdc",
+        "UFMG_41c5379237cacf04ee87bab8676247e1",
+        "UFRN_1201646fad2aff3ab86eb8d7c18b18cc",
+        "UFMG_a826d56af52990857cd78e6d72b8a268",
+        "UFRN_283d6d065be56682d03fc155965fb615",
+        "UFMG_9a96ac6bc7cfa88983c07c8211408741",
+        "CRUZ_aabb78a929b568f081660d0a6791463d",
+        "UFPE_dfc267740da5eb903479361c7aae6972",
+        "UFMG_8201fb49af5368d89071625cab64a32e"
+      ],
+      "calls": [
+        {
+          "http_status": 200,
+          "http_ms": 37.587,
+          "response_bytes": 116494,
+          "started_at": "2026-12-09T16:55:31.123-03:00",
+          "error": null,
+          "timeout": false,
+          "qtime_ms": 30,
+          "handler": "/solr/biblio/select",
+          "request_sha256": "f28797d8829b2a447432c1aac413ad1d84a00218d6dfab3ff294cf8a3718c201",
+          "partial_results": false,
+          "num_found": 50,
+          "num_found_exact": true,
+          "returned": 10,
+          "documents": [
+            {
+              "id": "UFMG_67ad5cca68f4e9517ae6b0d2c7eb9f9d",
+              "score": 0.92137575
+            },
+            {
+              "id": "CRUZ_848fa99032bbd18db9f653904809ccdc",
+              "score": 0.9157396
+            },
+            {
+              "id": "UFMG_41c5379237cacf04ee87bab8676247e1",
+              "score": 0.9048095
+            },
+            {
+              "id": "UFRN_1201646fad2aff3ab86eb8d7c18b18cc",
+              "score": 0.90464973
+            },
+            {
+              "id": "UFMG_a826d56af52990857cd78e6d72b8a268",
+              "score": 0.9032531
+            },
+            {
+              "id": "UFRN_283d6d065be56682d03fc155965fb615",
+              "score": 0.9029882
+            },
+            {
+              "id": "UFMG_9a96ac6bc7cfa88983c07c8211408741",
+              "score": 0.9027905
+            },
+            {
+              "id": "CRUZ_aabb78a929b568f081660d0a6791463d",
+              "score": 0.90275884
+            },
+            {
+              "id": "UFPE_dfc267740da5eb903479361c7aae6972",
+              "score": 0.9018352
+            },
+            {
+              "id": "UFMG_8201fb49af5368d89071625cab64a32e",
+              "score": 0.90054923
+            }
+          ]
+        },
+        {
+          "http_status": 200,
+          "http_ms": 38.209,
+          "response_bytes": 2166,
+          "started_at": "2026-12-09T16:55:31.162-03:00",
+          "error": null,
+          "timeout": false,
+          "qtime_ms": 33,
+          "handler": "/solr/biblio/select",
+          "request_sha256": "180344cfcb56a97dd3cfeab16ad9eec6d6d84ed49587ce627db2a87f14c25916",
+          "partial_results": false,
+          "num_found": 0,
+          "num_found_exact": true,
+          "returned": 0,
+          "documents": []
+        }
+      ]
+    },
+    {
+      "executionId": "A1-9.11-es03",
+      "sequence": 25,
+      "queryId": "es03",
+      "text": "ciencia abierta",
+      "language": "es",
+      "version": "9.11",
+      "solrVersion": "9.11.0",
+      "core": "biblio",
+      "mode": "semantic",
+      "parser": "knn",
+      "block": "A1",
+      "round": 1,
+      "topK": 50,
+      "minReturn": null,
+      "minTraverse": null,
+      "rows": 10,
+      "start": 0,
+      "started_at": "2026-12-09T16:55:31.200-03:00",
+      "qtime_ms": 24,
+      "qtime_all_ms": 33,
+      "primary_http_ms": 30.009,
+      "http_ms": 45.407,
+      "num_found": 50,
+      "num_found_exact": true,
+      "returned": 10,
+      "response_bytes": 96665,
+      "http_status": 200,
+      "partial_results": false,
+      "success": true,
+      "timeout": false,
+      "error": null,
+      "request_sha256s": [
+        "835ce6ead9164ad9f2d85dc6cdcfa85b46dff61dd31b6afb35bb6512283be5db",
+        "fd87dd33e5f7ea40d406a20841c820e645fdb8668e092b9c8401d2986bd40ccf"
+      ],
+      "num_found_subqueries": null,
+      "returned_ids": [
+        "CRUZ_b9265bd29619f555fbef7c2c18ed8bf5",
+        "CRUZ_42c6fdb8529f976b690af938f97b1fe1",
+        "CRUZ_c4c3b8a9fbb35de018869aed46733021",
+        "CRUZ_81dde82d177fe2c1cffc0c0fcac3d6e1",
+        "CRUZ_fb9a219efd94bfc1eb447026f061c18b",
+        "CRUZ_7e5ede57c05206a755b28a468ba0faf7",
+        "CRUZ_324e463db0b15dda18aa60c801e51cc7",
+        "CRUZ_a2b343f21baae5740debd8177785504a",
+        "CRUZ_243aa39b81b514cb722f3036f93b7ad4",
+        "CRUZ_21afae06f4567f2f83e3dd622f80e7c1"
+      ],
+      "calls": [
+        {
+          "http_status": 200,
+          "http_ms": 30.009,
+          "response_bytes": 95100,
+          "started_at": "2026-12-09T16:55:31.200-03:00",
+          "error": null,
+          "timeout": false,
+          "qtime_ms": 24,
+          "handler": "/solr/biblio/select",
+          "request_sha256": "835ce6ead9164ad9f2d85dc6cdcfa85b46dff61dd31b6afb35bb6512283be5db",
+          "partial_results": false,
+          "num_found": 50,
+          "num_found_exact": true,
+          "returned": 10,
+          "documents": [
+            {
+              "id": "CRUZ_b9265bd29619f555fbef7c2c18ed8bf5",
+              "score": 0.9374123
+            },
+            {
+              "id": "CRUZ_42c6fdb8529f976b690af938f97b1fe1",
+              "score": 0.9366625
+            },
+            {
+              "id": "CRUZ_c4c3b8a9fbb35de018869aed46733021",
+              "score": 0.9366625
+            },
+            {
+              "id": "CRUZ_81dde82d177fe2c1cffc0c0fcac3d6e1",
+              "score": 0.92719877
+            },
+            {
+              "id": "CRUZ_fb9a219efd94bfc1eb447026f061c18b",
+              "score": 0.9267342
+            },
+            {
+              "id": "CRUZ_7e5ede57c05206a755b28a468ba0faf7",
+              "score": 0.92226636
+            },
+            {
+              "id": "CRUZ_324e463db0b15dda18aa60c801e51cc7",
+              "score": 0.9222554
+            },
+            {
+              "id": "CRUZ_a2b343f21baae5740debd8177785504a",
+              "score": 0.9221391
+            },
+            {
+              "id": "CRUZ_243aa39b81b514cb722f3036f93b7ad4",
+              "score": 0.9219818
+            },
+            {
+              "id": "CRUZ_21afae06f4567f2f83e3dd622f80e7c1",
+              "score": 0.9188259
+            }
+          ]
+        },
+        {
+          "http_status": 200,
+          "http_ms": 15.398,
+          "response_bytes": 1565,
+          "started_at": "2026-12-09T16:55:31.231-03:00",
+          "error": null,
+          "timeout": false,
+          "qtime_ms": 9,
+          "handler": "/solr/biblio/select",
+          "request_sha256": "fd87dd33e5f7ea40d406a20841c820e645fdb8668e092b9c8401d2986bd40ccf",
+          "partial_results": false,
+          "num_found": 104,
+          "num_found_exact": true,
+          "returned": 0,
+          "documents": []
+        }
+      ]
+    },
+    {
+      "executionId": "A1-10.1-es03",
+      "sequence": 26,
+      "queryId": "es03",
+      "text": "ciencia abierta",
+      "language": "es",
+      "version": "10.1",
+      "solrVersion": "10.1.0",
+      "core": "biblio",
+      "mode": "semantic",
+      "parser": "knn",
+      "block": "A1",
+      "round": 1,
+      "topK": 50,
+      "minReturn": null,
+      "minTraverse": null,
+      "rows": 10,
+      "start": 0,
+      "started_at": "2026-12-09T16:55:31.247-03:00",
+      "qtime_ms": 6,
+      "qtime_all_ms": 19,
+      "primary_http_ms": 12.834,
+      "http_ms": 31.415,
+      "num_found": 50,
+      "num_found_exact": true,
+      "returned": 10,
+      "response_bytes": 104891,
+      "http_status": 200,
+      "partial_results": false,
+      "success": true,
+      "timeout": false,
+      "error": null,
+      "request_sha256s": [
+        "835ce6ead9164ad9f2d85dc6cdcfa85b46dff61dd31b6afb35bb6512283be5db",
+        "fd87dd33e5f7ea40d406a20841c820e645fdb8668e092b9c8401d2986bd40ccf"
+      ],
+      "num_found_subqueries": null,
+      "returned_ids": [
+        "CRUZ_b9265bd29619f555fbef7c2c18ed8bf5",
+        "CRUZ_42c6fdb8529f976b690af938f97b1fe1",
+        "CRUZ_c4c3b8a9fbb35de018869aed46733021",
+        "CRUZ_81dde82d177fe2c1cffc0c0fcac3d6e1",
+        "CRUZ_fb9a219efd94bfc1eb447026f061c18b",
+        "CRUZ_324e463db0b15dda18aa60c801e51cc7",
+        "CRUZ_7e5ede57c05206a755b28a468ba0faf7",
+        "CRUZ_243aa39b81b514cb722f3036f93b7ad4",
+        "CRUZ_a2b343f21baae5740debd8177785504a",
+        "CRUZ_21afae06f4567f2f83e3dd622f80e7c1"
+      ],
+      "calls": [
+        {
+          "http_status": 200,
+          "http_ms": 12.834,
+          "response_bytes": 103235,
+          "started_at": "2026-12-09T16:55:31.247-03:00",
+          "error": null,
+          "timeout": false,
+          "qtime_ms": 6,
+          "handler": "/solr/biblio/select",
+          "request_sha256": "835ce6ead9164ad9f2d85dc6cdcfa85b46dff61dd31b6afb35bb6512283be5db",
+          "partial_results": false,
+          "num_found": 50,
+          "num_found_exact": true,
+          "returned": 10,
+          "documents": [
+            {
+              "id": "CRUZ_b9265bd29619f555fbef7c2c18ed8bf5",
+              "score": 0.9375118
+            },
+            {
+              "id": "CRUZ_42c6fdb8529f976b690af938f97b1fe1",
+              "score": 0.93657166
+            },
+            {
+              "id": "CRUZ_c4c3b8a9fbb35de018869aed46733021",
+              "score": 0.93657166
+            },
+            {
+              "id": "CRUZ_81dde82d177fe2c1cffc0c0fcac3d6e1",
+              "score": 0.9271594
+            },
+            {
+              "id": "CRUZ_fb9a219efd94bfc1eb447026f061c18b",
+              "score": 0.9269917
+            },
+            {
+              "id": "CRUZ_324e463db0b15dda18aa60c801e51cc7",
+              "score": 0.9223425
+            },
+            {
+              "id": "CRUZ_7e5ede57c05206a755b28a468ba0faf7",
+              "score": 0.92224735
+            },
+            {
+              "id": "CRUZ_243aa39b81b514cb722f3036f93b7ad4",
+              "score": 0.9220904
+            },
+            {
+              "id": "CRUZ_a2b343f21baae5740debd8177785504a",
+              "score": 0.9215935
+            },
+            {
+              "id": "CRUZ_21afae06f4567f2f83e3dd622f80e7c1",
+              "score": 0.91867644
+            }
+          ]
+        },
+        {
+          "http_status": 200,
+          "http_ms": 18.581,
+          "response_bytes": 1656,
+          "started_at": "2026-12-09T16:55:31.260-03:00",
+          "error": null,
+          "timeout": false,
+          "qtime_ms": 13,
+          "handler": "/solr/biblio/select",
+          "request_sha256": "fd87dd33e5f7ea40d406a20841c820e645fdb8668e092b9c8401d2986bd40ccf",
+          "partial_results": false,
+          "num_found": 104,
+          "num_found_exact": true,
+          "returned": 0,
+          "documents": []
+        }
+      ]
+    },
+    {
+      "executionId": "A1-10.1-es04",
+      "sequence": 27,
+      "queryId": "es04",
+      "text": "alfabetización en la educación primaria",
+      "language": "es",
+      "version": "10.1",
+      "solrVersion": "10.1.0",
+      "core": "biblio",
+      "mode": "semantic",
+      "parser": "knn",
+      "block": "A1",
+      "round": 1,
+      "topK": 50,
+      "minReturn": null,
+      "minTraverse": null,
+      "rows": 10,
+      "start": 0,
+      "started_at": "2026-12-09T16:55:31.279-03:00",
+      "qtime_ms": 8,
+      "qtime_all_ms": 35,
+      "primary_http_ms": 17.626,
+      "http_ms": 49.95,
+      "num_found": 50,
+      "num_found_exact": true,
+      "returned": 10,
+      "response_bytes": 94651,
+      "http_status": 200,
+      "partial_results": false,
+      "success": true,
+      "timeout": false,
+      "error": null,
+      "request_sha256s": [
+        "58c1d2f5a1ece26ac9dcb5d801c6d93db2299ba7f5380c1ca5ee88568a062158",
+        "eadee94ae89be84bb747103116984300e0a0ed3158c89f6b36ce6057ea9cc348"
+      ],
+      "num_found_subqueries": null,
+      "returned_ids": [
+        "UFRN_51d1af0ea9dc8767f984e61a97770fab",
+        "UFRN_8054de0149dcfaa2de4ddbc0a7c75755",
+        "UFRN_41895222b5376dae3ebdb5e6887062a8",
+        "UFRN_6d7b9293c2d2434dcfdfa431b221e649",
+        "UFRN_8e34fd5e892fa9bc09bf5645e9a7a6b6",
+        "UFRN_5864ca3a65c1d9f921f33ab500088ea6",
+        "UFRN_32a72ae470f52a44830c2b7ff157425c",
+        "UFMG_2a41db6dc3f183deeffef187aef426a0",
+        "UFRN_707924e8e4dbb4eb8522846c4dee9a2c",
+        "UFMG_014862eedd70ac2f65850c0b1116f561"
+      ],
+      "calls": [
+        {
+          "http_status": 200,
+          "http_ms": 17.626,
+          "response_bytes": 92525,
+          "started_at": "2026-12-09T16:55:31.279-03:00",
+          "error": null,
+          "timeout": false,
+          "qtime_ms": 8,
+          "handler": "/solr/biblio/select",
+          "request_sha256": "58c1d2f5a1ece26ac9dcb5d801c6d93db2299ba7f5380c1ca5ee88568a062158",
+          "partial_results": false,
+          "num_found": 50,
+          "num_found_exact": true,
+          "returned": 10,
+          "documents": [
+            {
+              "id": "UFRN_51d1af0ea9dc8767f984e61a97770fab",
+              "score": 0.9298756
+            },
+            {
+              "id": "UFRN_8054de0149dcfaa2de4ddbc0a7c75755",
+              "score": 0.92409503
+            },
+            {
+              "id": "UFRN_41895222b5376dae3ebdb5e6887062a8",
+              "score": 0.92395234
+            },
+            {
+              "id": "UFRN_6d7b9293c2d2434dcfdfa431b221e649",
+              "score": 0.9236189
+            },
+            {
+              "id": "UFRN_8e34fd5e892fa9bc09bf5645e9a7a6b6",
+              "score": 0.9212563
+            },
+            {
+              "id": "UFRN_5864ca3a65c1d9f921f33ab500088ea6",
+              "score": 0.91981864
+            },
+            {
+              "id": "UFRN_32a72ae470f52a44830c2b7ff157425c",
+              "score": 0.9194914
+            },
+            {
+              "id": "UFMG_2a41db6dc3f183deeffef187aef426a0",
+              "score": 0.91701746
+            },
+            {
+              "id": "UFRN_707924e8e4dbb4eb8522846c4dee9a2c",
+              "score": 0.9166235
+            },
+            {
+              "id": "UFMG_014862eedd70ac2f65850c0b1116f561",
+              "score": 0.9149686
+            }
+          ]
+        },
+        {
+          "http_status": 200,
+          "http_ms": 32.324,
+          "response_bytes": 2126,
+          "started_at": "2026-12-09T16:55:31.297-03:00",
+          "error": null,
+          "timeout": false,
+          "qtime_ms": 27,
+          "handler": "/solr/biblio/select",
+          "request_sha256": "eadee94ae89be84bb747103116984300e0a0ed3158c89f6b36ce6057ea9cc348",
+          "partial_results": false,
+          "num_found": 6,
+          "num_found_exact": true,
+          "returned": 0,
+          "documents": []
+        }
+      ]
+    },
+    {
+      "executionId": "A1-9.11-es04",
+      "sequence": 28,
+      "queryId": "es04",
+      "text": "alfabetización en la educación primaria",
+      "language": "es",
+      "version": "9.11",
+      "solrVersion": "9.11.0",
+      "core": "biblio",
+      "mode": "semantic",
+      "parser": "knn",
+      "block": "A1",
+      "round": 1,
+      "topK": 50,
+      "minReturn": null,
+      "minTraverse": null,
+      "rows": 10,
+      "start": 0,
+      "started_at": "2026-12-09T16:55:31.330-03:00",
+      "qtime_ms": 23,
+      "qtime_all_ms": 40,
+      "primary_http_ms": 31.083,
+      "http_ms": 53.676,
+      "num_found": 50,
+      "num_found_exact": true,
+      "returned": 10,
+      "response_bytes": 87426,
+      "http_status": 200,
+      "partial_results": false,
+      "success": true,
+      "timeout": false,
+      "error": null,
+      "request_sha256s": [
+        "58c1d2f5a1ece26ac9dcb5d801c6d93db2299ba7f5380c1ca5ee88568a062158",
+        "eadee94ae89be84bb747103116984300e0a0ed3158c89f6b36ce6057ea9cc348"
+      ],
+      "num_found_subqueries": null,
+      "returned_ids": [
+        "UFRN_51d1af0ea9dc8767f984e61a97770fab",
+        "UFRN_8054de0149dcfaa2de4ddbc0a7c75755",
+        "UFRN_41895222b5376dae3ebdb5e6887062a8",
+        "UFRN_6d7b9293c2d2434dcfdfa431b221e649",
+        "UFRN_8e34fd5e892fa9bc09bf5645e9a7a6b6",
+        "UFRN_5864ca3a65c1d9f921f33ab500088ea6",
+        "UFRN_32a72ae470f52a44830c2b7ff157425c",
+        "UFMG_2a41db6dc3f183deeffef187aef426a0",
+        "UFRN_707924e8e4dbb4eb8522846c4dee9a2c",
+        "UFMG_014862eedd70ac2f65850c0b1116f561"
+      ],
+      "calls": [
+        {
+          "http_status": 200,
+          "http_ms": 31.083,
+          "response_bytes": 85676,
+          "started_at": "2026-12-09T16:55:31.330-03:00",
+          "error": null,
+          "timeout": false,
+          "qtime_ms": 23,
+          "handler": "/solr/biblio/select",
+          "request_sha256": "58c1d2f5a1ece26ac9dcb5d801c6d93db2299ba7f5380c1ca5ee88568a062158",
+          "partial_results": false,
+          "num_found": 50,
+          "num_found_exact": true,
+          "returned": 10,
+          "documents": [
+            {
+              "id": "UFRN_51d1af0ea9dc8767f984e61a97770fab",
+              "score": 0.9300268
+            },
+            {
+              "id": "UFRN_8054de0149dcfaa2de4ddbc0a7c75755",
+              "score": 0.9240879
+            },
+            {
+              "id": "UFRN_41895222b5376dae3ebdb5e6887062a8",
+              "score": 0.92398274
+            },
+            {
+              "id": "UFRN_6d7b9293c2d2434dcfdfa431b221e649",
+              "score": 0.9234771
+            },
+            {
+              "id": "UFRN_8e34fd5e892fa9bc09bf5645e9a7a6b6",
+              "score": 0.921175
+            },
+            {
+              "id": "UFRN_5864ca3a65c1d9f921f33ab500088ea6",
+              "score": 0.9197906
+            },
+            {
+              "id": "UFRN_32a72ae470f52a44830c2b7ff157425c",
+              "score": 0.91955996
+            },
+            {
+              "id": "UFMG_2a41db6dc3f183deeffef187aef426a0",
+              "score": 0.9171759
+            },
+            {
+              "id": "UFRN_707924e8e4dbb4eb8522846c4dee9a2c",
+              "score": 0.9164975
+            },
+            {
+              "id": "UFMG_014862eedd70ac2f65850c0b1116f561",
+              "score": 0.9150516
+            }
+          ]
+        },
+        {
+          "http_status": 200,
+          "http_ms": 22.593,
+          "response_bytes": 1750,
+          "started_at": "2026-12-09T16:55:31.362-03:00",
+          "error": null,
+          "timeout": false,
+          "qtime_ms": 17,
+          "handler": "/solr/biblio/select",
+          "request_sha256": "eadee94ae89be84bb747103116984300e0a0ed3158c89f6b36ce6057ea9cc348",
+          "partial_results": false,
+          "num_found": 6,
+          "num_found_exact": true,
+          "returned": 0,
+          "documents": []
+        }
+      ]
+    },
+    {
+      "executionId": "A1-9.11-es05",
+      "sequence": 29,
+      "queryId": "es05",
+      "text": "restauración forestal en el bioma amazónico",
+      "language": "es",
+      "version": "9.11",
+      "solrVersion": "9.11.0",
+      "core": "biblio",
+      "mode": "semantic",
+      "parser": "knn",
+      "block": "A1",
+      "round": 1,
+      "topK": 50,
+      "minReturn": null,
+      "minTraverse": null,
+      "rows": 10,
+      "start": 0,
+      "started_at": "2026-12-09T16:55:31.385-03:00",
+      "qtime_ms": 17,
+      "qtime_all_ms": 27,
+      "primary_http_ms": 23.087,
+      "http_ms": 37.997,
+      "num_found": 50,
+      "num_found_exact": true,
+      "returned": 10,
+      "response_bytes": 119216,
+      "http_status": 200,
+      "partial_results": false,
+      "success": true,
+      "timeout": false,
+      "error": null,
+      "request_sha256s": [
+        "26e622465b3a27ecf99e9350de0a6d2bd80eba9389bcf72bd0178789290e3e60",
+        "feb52e38c2db87ed0410083a8d27610e99d1e75a312ef0dbd3d04f7425d7fed6"
+      ],
+      "num_found_subqueries": null,
+      "returned_ids": [
+        "UFRN_6a75a9db421e263c2bb5e71eb27f2421",
+        "UFMG_a6f93c129cb9cf41d8201130c3b4197d",
+        "UFMG_60d647f13b7ddb89ef8a00a60ab55332",
+        "UFMG_93ee693661b82e90bd1b24217fe014fa",
+        "UFMG_b42387d43c67abc5fbf3850131cc85e7",
+        "UFMG_83d83bd08f56f8ee19e96287a727535b",
+        "UFRN_d4ae9352e5fb0f521f701d02bda69b42",
+        "UFRN_0d775bd1a9c7f4de7570a866cbb540f2",
+        "UFMG_08d358df7698fdc841fe0ae43ac6f93b",
+        "UFMG_3102964b9d813e7e05eff1d2c5ddd083"
+      ],
+      "calls": [
+        {
+          "http_status": 200,
+          "http_ms": 23.087,
+          "response_bytes": 117338,
+          "started_at": "2026-12-09T16:55:31.385-03:00",
+          "error": null,
+          "timeout": false,
+          "qtime_ms": 17,
+          "handler": "/solr/biblio/select",
+          "request_sha256": "26e622465b3a27ecf99e9350de0a6d2bd80eba9389bcf72bd0178789290e3e60",
+          "partial_results": false,
+          "num_found": 50,
+          "num_found_exact": true,
+          "returned": 10,
+          "documents": [
+            {
+              "id": "UFRN_6a75a9db421e263c2bb5e71eb27f2421",
+              "score": 0.90910333
+            },
+            {
+              "id": "UFMG_a6f93c129cb9cf41d8201130c3b4197d",
+              "score": 0.90227354
+            },
+            {
+              "id": "UFMG_60d647f13b7ddb89ef8a00a60ab55332",
+              "score": 0.900356
+            },
+            {
+              "id": "UFMG_93ee693661b82e90bd1b24217fe014fa",
+              "score": 0.89906484
+            },
+            {
+              "id": "UFMG_b42387d43c67abc5fbf3850131cc85e7",
+              "score": 0.89458704
+            },
+            {
+              "id": "UFMG_83d83bd08f56f8ee19e96287a727535b",
+              "score": 0.8934509
+            },
+            {
+              "id": "UFRN_d4ae9352e5fb0f521f701d02bda69b42",
+              "score": 0.89188373
+            },
+            {
+              "id": "UFRN_0d775bd1a9c7f4de7570a866cbb540f2",
+              "score": 0.89177126
+            },
+            {
+              "id": "UFMG_08d358df7698fdc841fe0ae43ac6f93b",
+              "score": 0.8905967
+            },
+            {
+              "id": "UFMG_3102964b9d813e7e05eff1d2c5ddd083",
+              "score": 0.89013016
+            }
+          ]
+        },
+        {
+          "http_status": 200,
+          "http_ms": 14.91,
+          "response_bytes": 1878,
+          "started_at": "2026-12-09T16:55:31.408-03:00",
+          "error": null,
+          "timeout": false,
+          "qtime_ms": 10,
+          "handler": "/solr/biblio/select",
+          "request_sha256": "feb52e38c2db87ed0410083a8d27610e99d1e75a312ef0dbd3d04f7425d7fed6",
+          "partial_results": false,
+          "num_found": 0,
+          "num_found_exact": true,
+          "returned": 0,
+          "documents": []
+        }
+      ]
+    },
+    {
+      "executionId": "A1-10.1-es05",
+      "sequence": 30,
+      "queryId": "es05",
+      "text": "restauración forestal en el bioma amazónico",
+      "language": "es",
+      "version": "10.1",
+      "solrVersion": "10.1.0",
+      "core": "biblio",
+      "mode": "semantic",
+      "parser": "knn",
+      "block": "A1",
+      "round": 1,
+      "topK": 50,
+      "minReturn": null,
+      "minTraverse": null,
+      "rows": 10,
+      "start": 0,
+      "started_at": "2026-12-09T16:55:31.424-03:00",
+      "qtime_ms": 9,
+      "qtime_all_ms": 19,
+      "primary_http_ms": 16.649,
+      "http_ms": 31.99,
+      "num_found": 50,
+      "num_found_exact": true,
+      "returned": 10,
+      "response_bytes": 129085,
+      "http_status": 200,
+      "partial_results": false,
+      "success": true,
+      "timeout": false,
+      "error": null,
+      "request_sha256s": [
+        "26e622465b3a27ecf99e9350de0a6d2bd80eba9389bcf72bd0178789290e3e60",
+        "feb52e38c2db87ed0410083a8d27610e99d1e75a312ef0dbd3d04f7425d7fed6"
+      ],
+      "num_found_subqueries": null,
+      "returned_ids": [
+        "UFRN_6a75a9db421e263c2bb5e71eb27f2421",
+        "UFMG_a6f93c129cb9cf41d8201130c3b4197d",
+        "UFMG_60d647f13b7ddb89ef8a00a60ab55332",
+        "UFMG_93ee693661b82e90bd1b24217fe014fa",
+        "UFMG_b42387d43c67abc5fbf3850131cc85e7",
+        "UFMG_83d83bd08f56f8ee19e96287a727535b",
+        "UFRN_d4ae9352e5fb0f521f701d02bda69b42",
+        "UFRN_0d775bd1a9c7f4de7570a866cbb540f2",
+        "UFMG_08d358df7698fdc841fe0ae43ac6f93b",
+        "UFMG_3102964b9d813e7e05eff1d2c5ddd083"
+      ],
+      "calls": [
+        {
+          "http_status": 200,
+          "http_ms": 16.649,
+          "response_bytes": 126209,
+          "started_at": "2026-12-09T16:55:31.424-03:00",
+          "error": null,
+          "timeout": false,
+          "qtime_ms": 9,
+          "handler": "/solr/biblio/select",
+          "request_sha256": "26e622465b3a27ecf99e9350de0a6d2bd80eba9389bcf72bd0178789290e3e60",
+          "partial_results": false,
+          "num_found": 50,
+          "num_found_exact": true,
+          "returned": 10,
+          "documents": [
+            {
+              "id": "UFRN_6a75a9db421e263c2bb5e71eb27f2421",
+              "score": 0.9092046
+            },
+            {
+              "id": "UFMG_a6f93c129cb9cf41d8201130c3b4197d",
+              "score": 0.9022229
+            },
+            {
+              "id": "UFMG_60d647f13b7ddb89ef8a00a60ab55332",
+              "score": 0.90020657
+            },
+            {
+              "id": "UFMG_93ee693661b82e90bd1b24217fe014fa",
+              "score": 0.89906
+            },
+            {
+              "id": "UFMG_b42387d43c67abc5fbf3850131cc85e7",
+              "score": 0.89464945
+            },
+            {
+              "id": "UFMG_83d83bd08f56f8ee19e96287a727535b",
+              "score": 0.89371324
+            },
+            {
+              "id": "UFRN_d4ae9352e5fb0f521f701d02bda69b42",
+              "score": 0.8917856
+            },
+            {
+              "id": "UFRN_0d775bd1a9c7f4de7570a866cbb540f2",
+              "score": 0.8914708
+            },
+            {
+              "id": "UFMG_08d358df7698fdc841fe0ae43ac6f93b",
+              "score": 0.8908818
+            },
+            {
+              "id": "UFMG_3102964b9d813e7e05eff1d2c5ddd083",
+              "score": 0.8904562
+            }
+          ]
+        },
+        {
+          "http_status": 200,
+          "http_ms": 15.341,
+          "response_bytes": 2876,
+          "started_at": "2026-12-09T16:55:31.441-03:00",
+          "error": null,
+          "timeout": false,
+          "qtime_ms": 10,
+          "handler": "/solr/biblio/select",
+          "request_sha256": "feb52e38c2db87ed0410083a8d27610e99d1e75a312ef0dbd3d04f7425d7fed6",
+          "partial_results": false,
+          "num_found": 0,
+          "num_found_exact": true,
+          "returned": 0,
+          "documents": []
+        }
+      ]
+    }
+  ]
+}

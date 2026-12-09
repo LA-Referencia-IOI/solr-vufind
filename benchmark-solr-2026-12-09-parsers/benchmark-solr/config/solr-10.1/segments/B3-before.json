@@ -1,0 +1,403 @@
+{
+  "timestamp": "2026-12-09T16:55:39.375-03:00",
+  "index": {
+    "numDocs": 223040,
+    "maxDoc": 232233,
+    "deletedDocs": 9193,
+    "version": 12192,
+    "segmentCount": 14,
+    "current": true,
+    "hasDeletions": true,
+    "directory": "NRTCachingDirectory(MMapDirectory@/var/solr/data/biblio/index lockFactory=org.apache.lucene.store.NativeFSLockFactory@198ad71b; maxCacheMB=48.0 maxMergeSizeMB=4.0)",
+    "segmentsFile": "segments_22b",
+    "segmentsFileSizeInBytes": 1331,
+    "userData": {
+      "commitCommandVer": "1884119549124542464",
+      "commitTimeMSec": "1796836423039"
+    },
+    "lastModified": "2026-12-09T17:13:43.039Z"
+  },
+  "segments": {
+    "responseHeader": {
+      "status": 0,
+      "QTime": 9
+    },
+    "info": {
+      "minSegmentLuceneVersion": "10.4.0",
+      "commitLuceneVersion": "10.4.0",
+      "numSegments": 14,
+      "segmentsFileName": "segments_22b",
+      "totalMaxDoc": 232233,
+      "userData": {
+        "commitCommandVer": "1884119549124542464",
+        "commitTimeMSec": "1796836423039"
+      }
+    },
+    "segments": {
+      "_2mc": {
+        "name": "_2mc",
+        "delCount": 0,
+        "softDelCount": 0,
+        "hasFieldUpdates": false,
+        "sizeInBytes": 15849447,
+        "size": 1000,
+        "age": "2026-12-09T17:09:04.290Z",
+        "source": "merge",
+        "version": "10.4.0",
+        "createdVersionMajor": 9,
+        "minVersion": "10.4.0",
+        "diagnostics": {
+          "os.version": "7.0.12-linuxkit",
+          "lucene.version": "10.4.0",
+          "source": "merge",
+          "timestamp": "2026-12-09T17:09:04.290Z",
+          "java.runtime.version": "21.0.13.1+2-LTS",
+          "os": "Linux",
+          "java.vendor": "Eclipse Adoptium",
+          "os.arch": "aarch64"
+        },
+        "attributes": {
+          "Lucene90StoredFieldsFormat.mode": "BEST_SPEED"
+        }
+      },
+      "_2dy": {
+        "name": "_2dy",
+        "delCount": 0,
+        "softDelCount": 0,
+        "hasFieldUpdates": false,
+        "sizeInBytes": 42197924,
+        "size": 2800,
+        "age": "2026-12-09T15:26:12.751Z",
+        "source": "merge",
+        "version": "10.4.0",
+        "createdVersionMajor": 9,
+        "minVersion": "10.4.0",
+        "diagnostics": {
+          "os.version": "7.0.12-linuxkit",
+          "lucene.version": "10.4.0",
+          "source": "merge",
+          "timestamp": "2026-12-09T15:26:12.751Z",
+          "java.runtime.version": "21.0.13.1+2-LTS",
+          "os": "Linux",
+          "java.vendor": "Eclipse Adoptium",
+          "os.arch": "aarch64"
+        },
+        "attributes": {
+          "Lucene90StoredFieldsFormat.mode": "BEST_SPEED"
+        }
+      },
+      "_2mh": {
+        "name": "_2mh",
+        "delCount": 0,
+        "softDelCount": 0,
+        "hasFieldUpdates": false,
+        "sizeInBytes": 15796182,
+        "size": 1000,
+        "age": "2026-12-09T17:10:48.842Z",
+        "source": "merge",
+        "version": "10.4.0",
+        "createdVersionMajor": 9,
+        "minVersion": "10.4.0",
+        "diagnostics": {
+          "os.version": "7.0.12-linuxkit",
+          "lucene.version": "10.4.0",
+          "source": "merge",
+          "timestamp": "2026-12-09T17:10:48.842Z",
+          "java.runtime.version": "21.0.13.1+2-LTS",
+          "os": "Linux",
+          "java.vendor": "Eclipse Adoptium",
+          "os.arch": "aarch64"
+        },
+        "attributes": {
+          "Lucene90StoredFieldsFormat.mode": "BEST_SPEED"
+        }
+      },
+      "_2ky": {
+        "name": "_2ky",
+        "delCount": 0,
+        "softDelCount": 0,
+        "hasFieldUpdates": false,
+        "sizeInBytes": 127721464,
+        "size": 9000,
+        "age": "2026-12-09T16:51:18.519Z",
+        "source": "merge",
+        "version": "10.4.0",
+        "createdVersionMajor": 9,
+        "minVersion": "10.4.0",
+        "diagnostics": {
+          "os.version": "7.0.12-linuxkit",
+          "lucene.version": "10.4.0",
+          "source": "merge",
+          "timestamp": "2026-12-09T16:51:18.519Z",
+          "java.runtime.version": "21.0.13.1+2-LTS",
+          "os": "Linux",
+          "java.vendor": "Eclipse Adoptium",
+          "os.arch": "aarch64"
+        },
+        "attributes": {
+          "Lucene90StoredFieldsFormat.mode": "BEST_SPEED"
+        }
+      },
+      "_2jp": {
+        "name": "_2jp",
+        "delCount": 0,
+        "softDelCount": 0,
+        "hasFieldUpdates": false,
+        "sizeInBytes": 398311083,
+        "size": 29304,
+        "age": "2026-12-09T16:35:13.230Z",
+        "source": "merge",
+        "version": "10.4.0",
+        "createdVersionMajor": 9,
+        "minVersion": "10.4.0",
+        "diagnostics": {
+          "os.version": "7.0.12-linuxkit",
+          "lucene.version": "10.4.0",
+          "source": "merge",
+          "timestamp": "2026-12-09T16:35:13.230Z",
+          "java.runtime.version": "21.0.13.1+2-LTS",
+          "os": "Linux",
+          "java.vendor": "Eclipse Adoptium",
+          "os.arch": "aarch64"
+        },
+        "attributes": {
+          "Lucene90StoredFieldsFormat.mode": "BEST_SPEED"
+        }
+      },
+      "_1nt": {
+        "name": "_1nt",
+        "delCount": 9193,
+        "softDelCount": 0,
+        "hasFieldUpdates": false,
+        "sizeInBytes": 761635075,
+        "size": 40221,
+        "age": "2026-12-09T11:19:43.524Z",
+        "source": "merge",
+        "version": "10.4.0",
+        "createdVersionMajor": 9,
+        "minVersion": "10.4.0",
+        "diagnostics": {
+          "os.version": "7.0.12-linuxkit",
+          "lucene.version": "10.4.0",
+          "source": "merge",
+          "timestamp": "2026-12-09T11:19:43.524Z",
+          "java.runtime.version": "21.0.13.1+2-LTS",
+          "os": "Linux",
+          "java.vendor": "Eclipse Adoptium",
+          "os.arch": "aarch64"
+        },
+        "attributes": {
+          "Lucene90StoredFieldsFormat.mode": "BEST_SPEED"
+        }
+      },
+      "_2am": {
+        "name": "_2am",
+        "delCount": 0,
+        "softDelCount": 0,
+        "hasFieldUpdates": false,
+        "sizeInBytes": 144431784,
+        "size": 7209,
+        "age": "2026-12-09T14:54:36.811Z",
+        "source": "merge",
+        "version": "10.4.0",
+        "createdVersionMajor": 9,
+        "minVersion": "10.4.0",
+        "diagnostics": {
+          "os.version": "7.0.12-linuxkit",
+          "lucene.version": "10.4.0",
+          "source": "merge",
+          "timestamp": "2026-12-09T14:54:36.811Z",
+          "java.runtime.version": "21.0.13.1+2-LTS",
+          "os": "Linux",
+          "java.vendor": "Eclipse Adoptium",
+          "os.arch": "aarch64"
+        },
+        "attributes": {
+          "Lucene90StoredFieldsFormat.mode": "BEST_SPEED"
+        }
+      },
+      "_2m7": {
+        "name": "_2m7",
+        "delCount": 0,
+        "softDelCount": 0,
+        "hasFieldUpdates": false,
+        "sizeInBytes": 105424221,
+        "size": 7400,
+        "age": "2026-12-09T17:07:18.834Z",
+        "source": "merge",
+        "version": "10.4.0",
+        "createdVersionMajor": 9,
+        "minVersion": "10.4.0",
+        "diagnostics": {
+          "os.version": "7.0.12-linuxkit",
+          "lucene.version": "10.4.0",
+          "source": "merge",
+          "timestamp": "2026-12-09T17:07:18.834Z",
+          "java.runtime.version": "21.0.13.1+2-LTS",
+          "os": "Linux",
+          "java.vendor": "Eclipse Adoptium",
+          "os.arch": "aarch64"
+        },
+        "attributes": {
+          "Lucene90StoredFieldsFormat.mode": "BEST_SPEED"
+        }
+      },
+      "_2cl": {
+        "name": "_2cl",
+        "delCount": 0,
+        "softDelCount": 0,
+        "hasFieldUpdates": false,
+        "sizeInBytes": 1161104834,
+        "size": 60914,
+        "age": "2026-12-09T15:11:54.856Z",
+        "source": "merge",
+        "version": "10.4.0",
+        "createdVersionMajor": 9,
+        "minVersion": "10.4.0",
+        "diagnostics": {
+          "os.version": "7.0.12-linuxkit",
+          "lucene.version": "10.4.0",
+          "source": "merge",
+          "timestamp": "2026-12-09T15:11:54.856Z",
+          "java.runtime.version": "21.0.13.1+2-LTS",
+          "os": "Linux",
+          "java.vendor": "Eclipse Adoptium",
+          "os.arch": "aarch64"
+        },
+        "attributes": {
+          "Lucene90StoredFieldsFormat.mode": "BEST_SPEED"
+        }
+      },
+      "_1zd": {
+        "name": "_1zd",
+        "delCount": 0,
+        "softDelCount": 0,
+        "hasFieldUpdates": false,
+        "sizeInBytes": 762520594,
+        "size": 39805,
+        "age": "2026-12-09T13:04:41.760Z",
+        "source": "merge",
+        "version": "10.4.0",
+        "createdVersionMajor": 9,
+        "minVersion": "10.4.0",
+        "diagnostics": {
+          "os.version": "7.0.12-linuxkit",
+          "lucene.version": "10.4.0",
+          "source": "merge",
+          "timestamp": "2026-12-09T13:04:41.760Z",
+          "java.runtime.version": "21.0.13.1+2-LTS",
+          "os": "Linux",
+          "java.vendor": "Eclipse Adoptium",
+          "os.arch": "aarch64"
+        },
+        "attributes": {
+          "Lucene90StoredFieldsFormat.mode": "BEST_SPEED"
+        }
+      },
+      "_2mm": {
+        "name": "_2mm",
+        "delCount": 0,
+        "softDelCount": 0,
+        "hasFieldUpdates": false,
+        "sizeInBytes": 16355830,
+        "size": 1000,
+        "age": "2026-12-09T17:12:33.912Z",
+        "source": "merge",
+        "version": "10.4.0",
+        "createdVersionMajor": 9,
+        "minVersion": "10.4.0",
+        "diagnostics": {
+          "os.version": "7.0.12-linuxkit",
+          "lucene.version": "10.4.0",
+          "source": "merge",
+          "timestamp": "2026-12-09T17:12:33.912Z",
+          "java.runtime.version": "21.0.13.1+2-LTS",
+          "os": "Linux",
+          "java.vendor": "Eclipse Adoptium",
+          "os.arch": "aarch64"
+        },
+        "attributes": {
+          "Lucene90StoredFieldsFormat.mode": "BEST_SPEED"
+        }
+      },
+      "_2gd": {
+        "name": "_2gd",
+        "delCount": 0,
+        "softDelCount": 0,
+        "hasFieldUpdates": false,
+        "sizeInBytes": 151025419,
+        "size": 9224,
+        "age": "2026-12-09T15:52:39.814Z",
+        "source": "merge",
+        "version": "10.4.0",
+        "createdVersionMajor": 9,
+        "minVersion": "10.4.0",
+        "diagnostics": {
+          "os.version": "7.0.12-linuxkit",
+          "lucene.version": "10.4.0",
+          "source": "merge",
+          "timestamp": "2026-12-09T15:52:39.814Z",
+          "java.runtime.version": "21.0.13.1+2-LTS",
+          "os": "Linux",
+          "java.vendor": "Eclipse Adoptium",
+          "os.arch": "aarch64"
+        },
+        "attributes": {
+          "Lucene90StoredFieldsFormat.mode": "BEST_SPEED"
+        }
+      },
+      "_2mq": {
+        "name": "_2mq",
+        "delCount": 0,
+        "softDelCount": 0,
+        "hasFieldUpdates": false,
+        "sizeInBytes": 9165658,
+        "size": 542,
+        "age": "2026-12-09T19:29:21.367Z",
+        "source": "merge",
+        "version": "10.4.0",
+        "createdVersionMajor": 9,
+        "minVersion": "10.4.0",
+        "diagnostics": {
+          "os.version": "7.0.12-linuxkit",
+          "lucene.version": "10.4.0",
+          "source": "merge",
+          "timestamp": "2026-12-09T19:29:21.367Z",
+          "java.runtime.version": "21.0.13.1+2-LTS",
+          "os": "Linux",
+          "java.vendor": "Eclipse Adoptium",
+          "os.arch": "aarch64"
+        },
+        "attributes": {
+          "Lucene90StoredFieldsFormat.mode": "BEST_SPEED"
+        }
+      },
+      "_28y": {
+        "name": "_28y",
+        "delCount": 0,
+        "softDelCount": 0,
+        "hasFieldUpdates": false,
+        "sizeInBytes": 442767842,
+        "size": 22814,
+        "age": "2026-12-09T14:38:09.025Z",
+        "source": "merge",
+        "version": "10.4.0",
+        "createdVersionMajor": 9,
+        "minVersion": "10.4.0",
+        "diagnostics": {
+          "os.version": "7.0.12-linuxkit",
+          "lucene.version": "10.4.0",
+          "source": "merge",
+          "timestamp": "2026-12-09T14:38:09.025Z",
+          "java.runtime.version": "21.0.13.1+2-LTS",
+          "os": "Linux",
+          "java.vendor": "Eclipse Adoptium",
+          "os.arch": "aarch64"
+        },
+        "attributes": {
+          "Lucene90StoredFieldsFormat.mode": "BEST_SPEED"
+        }
+      }
+    }
+  }
+}
