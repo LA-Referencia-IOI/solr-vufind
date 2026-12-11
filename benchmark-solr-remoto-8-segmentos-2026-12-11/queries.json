@@ -1,0 +1,77 @@
+[
+  {
+    "id": "pt01",
+    "language": "pt",
+    "text": "impactos das mudanças climáticas na agricultura familiar"
+  },
+  {
+    "id": "pt02",
+    "language": "pt",
+    "text": "uso de inteligência artificial no diagnóstico médico"
+  },
+  {
+    "id": "pt03",
+    "language": "pt",
+    "text": "energia solar e transição energética"
+  },
+  {
+    "id": "pt04",
+    "language": "pt",
+    "text": "preservação de patrimônio cultural digital"
+  },
+  {
+    "id": "pt05",
+    "language": "pt",
+    "text": "saúde mental de estudantes universitários"
+  },
+  {
+    "id": "en01",
+    "language": "en",
+    "text": "climate change impacts on family farming"
+  },
+  {
+    "id": "en02",
+    "language": "en",
+    "text": "artificial intelligence for medical diagnosis"
+  },
+  {
+    "id": "en03",
+    "language": "en",
+    "text": "solar power and energy transition"
+  },
+  {
+    "id": "en04",
+    "language": "en",
+    "text": "preservation of digital cultural heritage"
+  },
+  {
+    "id": "en05",
+    "language": "en",
+    "text": "mental health of university students"
+  },
+  {
+    "id": "es01",
+    "language": "es",
+    "text": "impactos del cambio climático en la agricultura familiar"
+  },
+  {
+    "id": "es02",
+    "language": "es",
+    "text": "inteligencia artificial en el diagnóstico médico"
+  },
+  {
+    "id": "es03",
+    "language": "es",
+    "text": "energía solar y transición energética"
+  },
+  {
+    "id": "es04",
+    "language": "es",
+    "text": "preservación del patrimonio cultural digital"
+  },
+  {
+    "id": "es05",
+    "language": "es",
+    "text": "salud mental de estudiantes universitarios"
+  }
+]
