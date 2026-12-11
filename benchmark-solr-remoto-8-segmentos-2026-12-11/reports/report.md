@@ -22,6 +22,15 @@ Valores em milissegundos. Cada célula mostra a primeira execução e a repetiç
 | Híbrida | `knn` | 162 / 121 | 165 / 117 |
 | Híbrida | `vectorSimilarity` | 120 / 118 | 116 / 116 |
 
+### Comparação percentual da primeira execução semântica
+
+| Parser | Solr 9.11 · mediana | Solr 10.1 · mediana | Redução da mediana no ambiente 10.1 |
+|---|---:|---:|---:|
+| `knn` | 686 ms | 118 ms | 82,8% |
+| `vectorSimilarity` | 373 ms | 124 ms | 66,8% |
+
+A redução é calculada por `(QTime do Solr 9.11 − QTime do Solr 10.1) / QTime do Solr 9.11`. Ela compara as medianas da primeira execução nos ambientes completos: o servidor do Solr 10.1 tinha 32 GB de RAM e vetores quantizados, enquanto o do Solr 9.11 tinha 16 GB de RAM e vetores densos. Não é possível atribuir o ganho somente à versão. Os caches não foram controlados, e uma consulta aleatória de aquecimento foi executada em cada servidor.
+
 ## Mediana do tempo HTTP total
 
 Inclui consulta principal, ortografia e rede; não inclui geração do embedding ou processamento do VuFind. Valores em ms, primeira / repetição.
